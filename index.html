@@ -350,10 +350,133 @@ main>.note{color:rgba(255,255,255,.82);padding:0 4px}
 .fq.top{bottom:auto;top:8px;animation-name:fqdn}
 @keyframes fqdn{from{transform:translateY(-115%);opacity:.4}}
 /*ENDFTCSS*/
+/*NCSS*/
+.cg .lbl{font-size:13px;font-weight:700;color:var(--mut);margin:8px 0 4px}
+.lbl b{color:var(--ink)}
+.hand{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;min-height:86px;padding:4px 0}
+.hand .cd,.tbl .cd{position:relative;left:auto;right:auto;width:58px;flex:none;justify-content:center;gap:4px;padding-top:0}
+.hand .cd b{font-size:20px}.hand .cd span{font-size:24px}
+.hand.sm{min-height:60px}.hand.sm .cd{width:40px}
+.hand.off{opacity:.6;pointer-events:none}
+#h0 .cd{transition:transform .12s}#h0 .cd:active{transform:translateY(-6px)}
+.tbl{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:120px;justify-content:center;background:radial-gradient(#1f8a5a,#146b45);border-radius:16px;margin:8px 0;color:#fff}
+.tbl small{font-weight:700;opacity:.85}
+.pile{position:relative;width:70px;height:98px}
+.pile .cd{position:absolute;width:64px;left:0;top:0}
+.pile .cd:last-child{left:6px;top:4px}
+.dice{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:6px 0 10px}
+.die{aspect-ratio:1;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);padding:9px;background:#fff;border-radius:14px;box-shadow:0 3px 0 #c8cde0,inset 0 0 0 2px #dde2f0;min-height:0}
+.die i{border-radius:50%;margin:16%;background:transparent}.die i.on{background:#141938}
+.die.h{background:#ffe8a3;box-shadow:0 3px 0 #e0b52a,inset 0 0 0 3px #f2b705;transform:translateY(-3px)}
+.die:disabled{opacity:.6}
+.sct{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.sct button{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:46px;padding:4px 8px;text-align:left}
+.sct button span{display:flex;flex-direction:column;line-height:1.1}
+.sct button b{font-size:14px}.sct button small{font-size:10px;color:var(--mut);font-weight:600}
+.sct button em{font-style:normal;font-weight:800;font-size:17px;min-width:26px;text-align:right}
+.sct button.pp em{color:var(--ok)}
+.sct button.dn{background:var(--line);opacity:1}.sct button.dn em{color:var(--ink)}
+.sct button:disabled{opacity:1}
+.sct .bon{grid-column:1/-1;display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--mut);padding:4px 6px}
+.ym{position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden;box-shadow:inset 0 0 0 2px var(--line)}
+.ymg{display:grid;grid-template-columns:repeat(10,1fr);grid-template-rows:repeat(10,1fr);position:absolute;inset:0}
+.ymg div{position:relative}.ymg .a{background:#fff3d6}.ymg .b{background:#ffe0a8}
+.ymg span{position:absolute;left:3px;top:2px;font-size:9px;font-weight:700;color:#9a7b45}
+.ym svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.lad line{stroke:#8b5a2b;stroke-width:1;stroke-linecap:round}
+.snk .sb{fill:none;stroke:#1d6b33;stroke-width:3.4;stroke-linecap:round}.snk .sp{fill:none;stroke:#3fbf5f;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:1.2 1.6}.snk .sh{fill:#1d6b33}
+.tok{position:absolute;width:7%;height:7%;border-radius:50%;transform:translate(-50%,-50%);transition:left .16s,top .16s;box-shadow:0 2px 4px rgba(0,0,0,.4);border:2px solid #fff;z-index:2}
+.tok.t0{background:#e8432a}.tok.t1{background:#f2b705}
+.ydie{width:52px;height:52px;border-radius:12px;background:#fff;color:#141938;display:grid;place-items:center;font-size:28px;font-weight:800;box-shadow:0 3px 0 #c8cde0,inset 0 0 0 2px #dde2f0;flex:none}
+.chb{display:grid;grid-template-columns:repeat(8,1fr);border-radius:10px;overflow:hidden;box-shadow:0 0 0 3px #6b4a2a}
+.chb div{aspect-ratio:1;position:relative;display:grid;place-items:center}
+.chb .lt{background:#f0d9b5}.chb .dk{background:#b58863}
+.chb .lm{box-shadow:inset 0 0 0 100px rgba(242,183,5,.35)}.chb .sel{box-shadow:inset 0 0 0 100px rgba(22,160,133,.5)}.chb .chk{box-shadow:inset 0 0 0 100px rgba(232,67,42,.65)}
+.chb .tg::after{content:"";width:28%;height:28%;border-radius:50%;background:rgba(20,25,56,.35)}
+.chb .tc::after{content:"";position:absolute;inset:4%;border-radius:50%;box-shadow:inset 0 0 0 4px rgba(20,25,56,.35)}
+.chb span{font-size:min(9vw,44px);line-height:1;font-family:"Segoe UI Symbol","Apple Symbols","DejaVu Sans",sans-serif;user-select:none}
+.chb span.w{color:#fff;text-shadow:0 0 2px #000,0 0 1px #000,1px 1px 0 #000,-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000}
+.chb span.b{color:#1d1a26;text-shadow:0 0 1px rgba(255,255,255,.6)}
+.chb em{position:absolute;font-style:normal;font-size:9px;font-weight:700;opacity:.65;pointer-events:none}.chb .rk{left:2px;top:1px}.chb .fl{right:2px;bottom:0}
+svg.mor{display:block;width:100%;max-width:440px;margin:0 auto;aspect-ratio:1;touch-action:manipulation}
+.mor .wood{fill:#d9a868;stroke:#8b5a2b;stroke-width:.06}
+.mor line{stroke:#5a3a1e;stroke-width:.07;stroke-linecap:round}
+.mor .pt{fill:#5a3a1e}.mor .hint{fill:rgba(22,160,133,.55)}
+.mor .pc{stroke-width:.05}.mor .p1{fill:#f4f1ea;stroke:#555}.mor .p2{fill:#1d2233;stroke:#000}.mor .q1{fill:#e8432a;stroke:#8a1f12}.mor .q2{fill:#2350c4;stroke:#10286a}
+.mor .sel{stroke:#16a085;stroke-width:.1}.mor .rm{stroke:#e8432a;stroke-width:.1;stroke-dasharray:.12 .08}
+.mor.u3 .pc{stroke-width:.04}
+.mat{display:flex;flex-direction:column;align-items:center;gap:14px;padding:14px 0;background:radial-gradient(#5b3a22,#3d2614);border-radius:16px}
+.mrow{display:flex;gap:6px}
+.mt{width:22px;min-height:0;height:70px;padding:0;background:transparent;display:flex;flex-direction:column;align-items:center}
+.mt i{display:block;width:6px;height:100%;background:linear-gradient(#e8432a 0 14%,#f3d9a4 14%);border-radius:3px 3px 2px 2px;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.mt.s i{transform:translateY(-8px);box-shadow:0 0 0 2px #ffd34d}
+.sea{display:grid;grid-template-columns:repeat(10,1fr);gap:2px;background:#0d3d6b;padding:3px;border-radius:12px;max-width:220px;margin:0 auto}
+.sea.big{max-width:none}
+.sea div{aspect-ratio:1;background:#2f7fc1;border-radius:3px;position:relative}
+.sea.big div{cursor:pointer}
+.sea.off{opacity:.75}
+.sea div.s{background:#9aa3b0}
+.sea div.m::after{content:"";position:absolute;inset:36%;border-radius:50%;background:rgba(255,255,255,.75)}
+.sea div.h{background:#e8432a}.sea div.h::after{content:"";position:absolute;inset:25%;border-radius:50%;background:#ffd34d}
+.sea div.k{background:#6b1a10}.sea div.rv{background:#5a6475}
+svg.hx{display:block;width:100%;touch-action:manipulation}
+.hx polygon{stroke:#3a4256;stroke-width:.07;cursor:pointer}
+.hx .em{fill:#eef0f6}.hx .p1{fill:#e8432a}.hx .p2{fill:#2350c4}.hx .ls{stroke:#f2b705;stroke-width:.18}
+.hx .e1{stroke:#e8432a;stroke-width:.45;stroke-linecap:round}.hx .e2{stroke:#2350c4;stroke-width:.45;stroke-linecap:round}
+.ux{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--ink);padding:6px;border-radius:14px}
+.ux .sb{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);padding:3px;border-radius:8px;transition:box-shadow .2s}
+.ux .sb.act{box-shadow:0 0 0 3px #f2b705;background:#ffe9a8}
+.ux button{aspect-ratio:1;min-height:0;padding:0;border-radius:4px;background:var(--card);font-size:min(4.6vw,20px);font-weight:900}
+.ux button.x{color:#e8432a}.ux button.o{color:#2350c4}.ux button.ls{box-shadow:inset 0 0 0 2px #f2b705}
+.ux .sb.w1 button,.ux .sb.w2 button{opacity:.35}.ux .sb.w3 button{opacity:.5}
+.ux .sb b{position:absolute;inset:0;display:grid;place-items:center;font-size:min(20vw,90px);font-weight:900;pointer-events:none}
+.ux .sb.w1 b{color:#e8432a}.ux .sb.w2 b{color:#2350c4}
+.kk{display:grid;grid-template-columns:repeat(8,1fr);border-radius:10px;overflow:hidden;box-shadow:0 0 0 3px #3d5a2a}
+.kk div{aspect-ratio:1;display:grid;place-items:center;position:relative}
+.kk .lt{background:#e9f0d8}.kk .dk{background:#6f9a45}
+.kk .tg::after{content:"";width:30%;height:30%;border-radius:50%;background:rgba(255,255,255,.7)}
+.kk .sel{box-shadow:inset 0 0 0 3px #f2b705}
+.kk svg{width:86%;height:86%;position:absolute}
+.rsb{display:grid;grid-template-columns:repeat(8,1fr);gap:2px;padding:3px;background:var(--ink);border-radius:12px}
+.rsb div{aspect-ratio:1;border-radius:4px;position:relative;transition:background .3s}
+.rsb div.o1::after,.rsb div.o2::after{content:"";position:absolute;inset:32%;border-radius:50%;background:rgba(255,255,255,.75)}
+.rsb div.o2::after{background:rgba(20,25,56,.75)}
+.rsc{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px}
+.rsc button{aspect-ratio:1;min-height:0;border-radius:12px;color:#fff;font-weight:900;font-size:16px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.2)}
+.rsc button:disabled{opacity:.35}
+/*ENDNCSS*/
+/*TCSS*/
+#help{margin-left:auto;flex:none;width:40px;height:40px;min-height:0;padding:0;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:20px;font-weight:800;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+#help[hidden]{display:none}
+.tut{position:fixed;inset:0;z-index:50;background:rgba(8,12,34,.62);display:flex;align-items:flex-end;justify-content:center;padding:12px;animation:tfin .2s ease-out;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.tut.out{opacity:0;transition:opacity .18s}
+@keyframes tfin{from{opacity:0}}
+.tbox{width:100%;max-width:520px;background:var(--card);color:var(--ink);border-radius:24px;padding:16px 16px 14px;box-shadow:0 20px 50px rgba(0,0,0,.45);animation:tup .32s cubic-bezier(.2,1,.3,1.1);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;margin-bottom:env(safe-area-inset-bottom)}
+@keyframes tup{from{transform:translateY(40px);opacity:.3}}
+@media(min-height:700px){.tut{align-items:center}}
+.thd{display:flex;align-items:center;gap:10px}
+.thd i{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:800;font-size:15px;flex:none}
+.thd div{flex:1;min-width:0}
+.thd small{display:block;font-size:12px;font-weight:700;color:var(--mut)}
+.thd b{font-size:19px}
+.tsk{min-height:36px;padding:0 14px;font-size:14px;background:var(--key)}
+.tdots{display:flex;gap:5px;margin:14px 0 6px}
+.tdots span{flex:1;height:5px;border-radius:3px;background:var(--line);transition:background .2s}
+.tdots .dn{background:color-mix(in srgb,var(--acc) 45%,var(--line))}.tdots .on{background:var(--acc)}
+.tstep{font-size:12px;font-weight:700;color:var(--mut)}
+.tbox h3{font-size:22px;margin:4px 0 8px}
+.tbody{font-size:16px;line-height:1.5;min-height:96px}
+.tbody p{margin:0 0 8px}
+.tbody ul{margin:0 0 8px;padding-left:20px}.tbody li{margin:3px 0}
+.tfoot{font-size:13px;color:var(--mut);background:var(--key);border-radius:12px;padding:8px 10px;margin:6px 0 0}
+.tnav{display:flex;gap:8px;margin-top:12px}
+.tnav button{flex:1;min-height:50px;font-size:17px}
+.tnav button:disabled{opacity:.4}
+/*ENDTCSS*/
 </style>
 </head>
 <body>
-<header><button id="back" aria-label="Oyunlara dön">‹ Oyunlar</button><h1 id="ttl">Cep Oyunları</h1></header>
+<header><button id="back" aria-label="Oyunlara dön">‹ Oyunlar</button><h1 id="ttl">Cep Oyunları</h1><button id="help" aria-label="Nasıl oynanır" hidden>?</button></header>
 <main id="view"></main>
 <div id="toast" role="status"></div>
 <script>
@@ -2394,6 +2517,694 @@ function onyap(v){
   $('#go',v).onclick=()=>{if(!run)start()};draw();
 }
 
+/* ---------- YENİ KART VE STRATEJİ OYUNLARI ---------- */
+const SUITS=['♠','♥','♦','♣'],RANKS=['','A','2','3','4','5','6','7','8','9','10','J','Q','K'];
+const newDeck=()=>shuffle([...Array(52)].map((_,i)=>({s:(i/13)|0,r:i%13+1})));
+const cardH=(c,extra='')=>`<div class="cd ${c.s==1||c.s==2?'r':'k'}" ${extra}><b>${RANKS[c.r]}</b><span>${SUITS[c.s]}</span></div>`;
+const backH=()=>`<div class="cd bk"></div>`;
+function modeSeg(m,opts){return`<div class="seg" id="md">${opts.map(([k,n])=>`<button data-m="${k}" class="${k==m?'on':''}">${n}</button>`).join('')}</div>`}
+
+/* ---------- YİRMİ BİR ---------- */
+function yirmibir(v){
+  let D,P,K,chips=store.get('yb:c',100),bet=store.get('yb:b',10),stake=0,play=false;
+  v.innerHTML=`<div class="panel cg"><div class="stat"><span>Fiş <b id="ch"></b></span><span>Bahis <b id="bt"></b></span><span>Kazanılan el <b id="wn"></b></span></div>
+  <div class="lbl">Kurpiyer <b id="kv"></b></div><div class="hand" id="kh"></div><div class="lbl">Sen <b id="pv"></b></div><div class="hand" id="ph"></div>
+  <div class="msg" id="ms">Bahsini seç ve Dağıt'a bas</div>
+  <div class="row" id="bb"><div class="seg" style="flex:1;margin:0">${[5,10,25].map(b=>`<button data-b="${b}">${b} fiş</button>`).join('')}</div><button id="dl" class="pri">Dağıt</button></div>
+  <div class="row" id="pb" style="display:none"><button id="ht" class="pri">Kart çek</button><button id="st">Dur</button><button id="db">İkiye katla</button></div></div>
+  <p class="note">21'i geçmeden kurpiyerden yüksek toplam yap. Resimli kartlar 10, A 1 ya da 11 sayılır. İlk iki kartla 21 yaparsan bahsinin 1,5 katını kazanırsın. Kurpiyer 17'ye kadar kart çeker.</p>`;
+  const val=h=>{let t=0,a=0;for(const c of h){t+=c.r==1?11:c.r>10?10:c.r;if(c.r==1)a++}while(t>21&&a){t-=10;a--}return t};
+  const bj=h=>h.length==2&&val(h)==21;
+  function draw(hide){$('#ch',v).textContent=chips;$('#bt',v).textContent=play?stake:bet;$('#wn',v).textContent=store.get('yb:w',0);
+    $('#kh',v).innerHTML=K?K.map((c,i)=>i==1&&hide?backH():cardH(c)).join(''):'';$('#ph',v).innerHTML=P?P.map(c=>cardH(c)).join(''):'';
+    $('#kv',v).textContent=K?(hide?val([K[0]])+' + ?':val(K)):'';$('#pv',v).textContent=P?val(P):'';
+    $$('#bb [data-b]',v).forEach(b=>b.className=+b.dataset.b==bet?'on':'');$('#bb',v).style.display=play?'none':'flex';$('#pb',v).style.display=play?'flex':'none';$('#db',v).disabled=!play||P.length!=2||chips<stake}
+  function deal(){if(chips<5){chips=100;toast('Fişin bitti, 100 fişle yeniden başladın')}stake=Math.min(bet,chips);chips-=stake;D=newDeck();P=[D.pop(),D.pop()];K=[D.pop(),D.pop()];play=true;$('#ms',v).textContent='Kart çek ya da dur';draw(true);if(bj(P)||bj(K))later(finish,600)}
+  function finish(){play=false;while(!bj(P)&&val(P)<=21&&val(K)<17)K.push(D.pop());const p=val(P),k=val(K);let m,win=0;
+    if(bj(P)&&!bj(K)){win=Math.floor(stake*2.5);m='Yirmi bir! Kazandın'}else if(bj(P)&&bj(K)){win=stake;m='İkinizde de yirmi bir, berabere'}else if(p>21){m='21\'i geçtin, kaybettin'}else if(bj(K)){m='Kurpiyer yirmi bir yaptı, kaybettin'}
+    else if(k>21){win=stake*2;m='Kurpiyer 21\'i geçti, kazandın'}else if(p>k){win=stake*2;m=`${p} - ${k}, kazandın`}else if(p==k){win=stake;m=`${p} - ${k}, berabere`}else m=`${p} - ${k}, kaybettin`;
+    chips+=win;if(win>stake)store.set('yb:w',store.get('yb:w',0)+1);store.set('yb:c',chips);$('#ms',v).textContent=m+(win>stake?` (+${win-stake} fiş)`:win==stake?' (bahis geri)':` (−${stake} fiş)`);draw(false)}
+  $('#bb',v).onclick=e=>{const b=e.target.closest('[data-b]');if(b){bet=+b.dataset.b;store.set('yb:b',bet);draw()}};
+  $('#dl',v).onclick=deal;
+  $('#ht',v).onclick=()=>{if(!play)return;P.push(D.pop());const t=val(P);draw(true);if(t>=21)later(finish,400)};
+  $('#st',v).onclick=()=>{if(play)finish()};
+  $('#db',v).onclick=()=>{if(!play||P.length!=2||chips<stake)return;chips-=stake;stake*=2;P.push(D.pop());draw(true);later(finish,500)};
+  draw();
+}
+
+/* ---------- PİŞTİ ---------- */
+function pisti(v){
+  let D,H,T,cap,pis,last,turn,busy,over,seen;
+  v.innerHTML=`<div class="panel cg"><div class="stat"><span>Sen <b id="s0">0</b></span><span id="dk"></span><span>Telefon <b id="s1">0</b></span></div>
+  <div class="hand sm" id="h1"></div><div class="tbl" id="tb"></div><div class="hand" id="h0"></div><div class="msg" id="ms"></div>
+  <div class="row"><button id="nw" class="pri">Yeni oyun</button></div></div>
+  <p class="note">Ortadaki en üst kartla aynı değerde bir kart atarsan ya da vale (J) atarsan ortadaki bütün kartları alırsın. Ortada tek kart varken aynısını atarsan pişti olur: 10 puan, valeyle vale piştisi 20 puan. Sonda en çok kartı alan 3, her A ve J 1, sinek 2 iki, karo 10 üç puan alır.</p>`;
+  const pts=i=>cap[i].reduce((s,c)=>s+(c.r==1||c.r==11?1:0)+(c.s==3&&c.r==2?2:0)+(c.s==2&&c.r==10?3:0),0)+pis[i];
+  function start(){D=newDeck();T=D.splice(0,4);H=[D.splice(0,4),D.splice(0,4)];cap=[[],[]];pis=[0,0];last=-1;turn=0;busy=false;over=false;seen=Array(14).fill(0);seen[T[3].r]++;$('#ms',v).textContent='Bir kart seç';draw()}
+  function draw(){const top=T[T.length-1];$('#s0',v).textContent=pts(0);$('#s1',v).textContent=pts(1);$('#dk',v).textContent=`Deste ${D.length}`;
+    $('#h1',v).innerHTML=H[1].map(backH).join('');$('#h0',v).innerHTML=H[0].map((c,i)=>cardH(c,`data-i="${i}"`)).join('');
+    $('#tb',v).innerHTML=T.length?`<div class="pile">${T.length>1?backH():''}${cardH(top)}</div><small>${T.length} kart</small>`:'<small>Masa boş</small>';
+    $('#h0',v).classList.toggle('off',turn!=0||busy||over)}
+  function play(pl,i){const c=H[pl].splice(i,1)[0],top=T[T.length-1];seen[c.r]++;let msg='';
+    if(T.length&&(c.r==top.r||c.r==11)){if(T.length==1&&c.r==top.r){const p=c.r==11?20:10;pis[pl]+=p;msg=(pl?'Telefon pişti yaptı! ':'Pişti! ')+`+${p}`}else msg=(pl?'Telefon ':'')+`${T.length+1} kart ${pl?'aldı':'aldın'}`;T.push(c);cap[pl].push(...T);T=[];last=pl}else T.push(c);
+    $('#ms',v).textContent=msg||(pl?'Telefon '+RANKS[c.r]+SUITS[c.s]+' attı':'');
+    if(!H[0].length&&!H[1].length){if(D.length){H=[D.splice(0,4),D.splice(0,4)]}else return end()}
+    turn=1-pl;draw();if(turn==1){busy=true;draw();later(ai,800)}}
+  function ai(){busy=false;const h=H[1],top=T[T.length-1];let i=-1;
+    if(T.length){i=h.findIndex(c=>c.r==top.r&&c.r!=11);if(i<0&&top.r==11)i=h.findIndex(c=>c.r==11);if(i<0&&(T.length>=3||(T.length==1&&top.r!=11&&false)))i=h.findIndex(c=>c.r==11)}
+    if(i<0){let best=1e9;h.forEach((c,k)=>{if(c.r==11&&h.some(x=>x.r!=11))return;const risk=(4-seen[c.r]-h.filter(x=>x.r==c.r).length)+(c.r==1?1:0)+(c.s==2&&c.r==10?2:0)+(c.s==3&&c.r==2?1.5:0)+(T.length==0?0:.5)+Math.random()*.3;if(risk<best){best=risk;i=k}});if(i<0)i=0}
+    play(1,i)}
+  function end(){if(T.length&&last>=0){cap[last].push(...T);T=[]}over=true;const a=cap[0].length,b=cap[1].length;let s0=pts(0)+(a>b?3:0),s1=pts(1)+(b>a?3:0);draw();$('#s0',v).textContent=s0;$('#s1',v).textContent=s1;
+    $('#ms',v).textContent=(s0>s1?'Kazandın! ':s0<s1?'Telefon kazandı. ':'Berabere. ')+`${s0} - ${s1} (kart: ${a} - ${b})`;if(s0>s1)store.set('pi:w',store.get('pi:w',0)+1)}
+  $('#h0',v).onclick=e=>{const d=e.target.closest('[data-i]');if(!d||turn!=0||busy||over)return;play(0,+d.dataset.i)};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- BEŞ ZAR ---------- */
+function beszar(v){
+  const CAT=[['Birler','1'],['İkiler','2'],['Üçler','3'],['Dörtler','4'],['Beşler','5'],['Altılar','6'],['Üçlü','Aynı 3 zar: toplam'],['Dörtlü','Aynı 4 zar: toplam'],['Ful','3 + 2 aynı: 25'],['Küçük sıra','4 sıralı: 30'],['Büyük sıra','5 sıralı: 40'],['Beş zar','5 aynı: 50'],['Şans','Toplam']];
+  const PIP={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
+  let d,hold,rolls,sc,over;
+  v.innerHTML=`<div class="panel"><div class="stat"><span>Puan <b id="tt">0</b></span><span>Atış <b id="rl"></b></span><span>En iyi <b id="bs"></b></span></div><div class="dice" id="dc"></div><div class="msg" id="ms"></div><div class="row"><button id="ro" class="pri">Zar at</button></div><div class="sct" id="sc"></div><div class="row" style="margin-top:8px"><button id="nw">Yeni oyun</button></div></div>
+  <p class="note">Her turda en çok 3 kez zar atarsın. Tutmak istediğin zarlara dokun, kalanları yeniden at. Sonra tablodan bir satır seçip puanını yaz. Her satır bir kez kullanılır. Üst altı satırın toplamı 63 ya da fazlaysa 35 puan hediye.</p>`;
+  const score=(k,a)=>{const c=Array(7).fill(0);a.forEach(x=>c[x]++);const sum=a.reduce((s,x)=>s+x,0),has=n=>c.some(x=>x>=n),st=new Set(a);
+    if(k<6)return c[k+1]*(k+1);if(k==6)return has(3)?sum:0;if(k==7)return has(4)?sum:0;if(k==8)return(c.includes(3)&&c.includes(2))||has(5)?25:0;
+    if(k==9)return[[1,2,3,4],[2,3,4,5],[3,4,5,6]].some(r=>r.every(x=>st.has(x)))?30:0;if(k==10)return[[1,2,3,4,5],[2,3,4,5,6]].some(r=>r.every(x=>st.has(x)))?40:0;if(k==11)return has(5)?50:0;return sum};
+  const upper=()=>sc.slice(0,6).reduce((s,x)=>s+(x??0),0),total=()=>sc.reduce((s,x)=>s+(x??0),0)+(upper()>=63?35:0);
+  function start(){d=[1,2,3,4,5];hold=[0,0,0,0,0];rolls=0;sc=Array(13).fill(null);over=false;$('#ms',v).textContent='Zar at ile başla';$('#bs',v).textContent=best('bz')||0;draw()}
+  function draw(){$('#dc',v).innerHTML=d.map((x,i)=>`<button class="die${hold[i]?' h':''}" data-i="${i}" ${rolls?'':'disabled'} aria-label="Zar ${x}${hold[i]?', tutuldu':''}">${[...Array(9)].map((_,k)=>`<i class="${PIP[x].includes(k)?'on':''}"></i>`).join('')}</button>`).join('');
+    $('#rl',v).textContent=`${rolls} / 3`;$('#ro',v).disabled=rolls>=3||over;$('#ro',v).textContent=rolls?`Yeniden at (${3-rolls} hak)`:'Zar at';$('#tt',v).textContent=total();
+    $('#sc',v).innerHTML=CAT.map(([n,h],k)=>{const done=sc[k]!=null,p=rolls&&!done?score(k,d):null;return`<button data-k="${k}" class="${done?'dn':''}${p?' pp':''}" ${done||!rolls||over?'disabled':''}><span><b>${n}</b><small>${h}</small></span><em>${done?sc[k]:p!=null?p:''}</em></button>`}).join('')+`<div class="bon"><span>Üst bölüm ${upper()} / 63</span><b>${upper()>=63?'+35':''}</b></div>`}
+  function roll(){if(rolls>=3||over)return;rolls++;let n=0;const t=setInterval(()=>{d=d.map((x,i)=>hold[i]?x:1+rnd(6));draw();if(++n>=6){clearInterval(t);$('#ms',v).textContent=rolls<3?'Tutacağın zarlara dokun ya da tablodan seç':'Tablodan bir satır seç'}},55);leave(()=>clearInterval(t))}
+  $('#ro',v).onclick=roll;
+  $('#dc',v).onclick=e=>{const b=e.target.closest('[data-i]');if(!b||!rolls||over)return;hold[+b.dataset.i]^=1;draw()};
+  $('#sc',v).onclick=e=>{const b=e.target.closest('[data-k]');if(!b||!rolls||over)return;const k=+b.dataset.k;if(sc[k]!=null)return;sc[k]=score(k,d);rolls=0;hold=[0,0,0,0,0];
+    if(sc.every(x=>x!=null)){over=true;const t=total(),b2=best('bz',t);$('#bs',v).textContent=b2;$('#ms',v).textContent=`Oyun bitti: ${t} puan`+(t>=b2?' (en iyi!)':'')}else $('#ms',v).textContent=`${CAT[k][0]}: ${sc[k]} puan. Zar at`;draw()};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- YILAN MERDİVEN ---------- */
+function yilanmer(v){
+  const LAD={3:22,8:30,20:41,27:56,50:69,63:81,72:91},SNK={17:4,33:12,46:25,59:40,67:49,85:57,92:71,98:79};
+  let mode=store.get('ym:m','ai'),pos,turn,busy,over;
+  const xy=n=>{const r=((n-1)/10)|0,c=r%2?9-(n-1)%10:(n-1)%10;return[c*10+5,(9-r)*10+5]};
+  v.innerHTML=modeSeg(mode,[['ai','Telefona karşı'],['pp','İki kişi']])+`<div class="panel"><div class="stat"><span><i class="dot" style="background:#e8432a"></i><span id="n0">Sen</span> <b id="p0">1</b></span><span id="who"></span><span><i class="dot" style="background:#f2b705"></i><span id="n1">Telefon</span> <b id="p1">1</b></span></div>
+  <div class="ym" id="bd"></div><div class="row" style="align-items:center;margin-top:10px"><div class="ydie" id="dv">?</div><button id="ro" class="pri" style="flex:1">Zar at</button></div><div class="msg" id="ms"></div><div class="row"><button id="nw">Yeni oyun</button></div></div>
+  <p class="note">Sırayla zar atıp piyonunu ilerlet. Merdivenin altına gelirsen yukarı çıkarsın, yılanın başına gelirsen kuyruğuna inersin. 6 atan bir daha atar. 100'e tam sayıyla varan kazanır, fazla gelirse geri sayar.</p>`;
+  function board(){let cells='';for(let gr=0;gr<10;gr++)for(let gc=0;gc<10;gc++){const r=9-gr,n=r*10+(r%2?10-gc:gc+1);cells+=`<div class="${(gr+gc)%2?'a':'b'}"><span>${n}</span></div>`}
+    let s='';for(const [a,b] of Object.entries(LAD)){const [x1,y1]=xy(+a),[x2,y2]=xy(b),dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy),nx=-dy/l*1.8,ny=dx/l*1.8;let rungs='';for(let t=.08;t<1;t+=4/l)rungs+=`<line x1="${x1+dx*t+nx}" y1="${y1+dy*t+ny}" x2="${x1+dx*t-nx}" y2="${y1+dy*t-ny}"/>`;
+      s+=`<g class="lad"><line x1="${x1+nx}" y1="${y1+ny}" x2="${x2+nx}" y2="${y2+ny}"/><line x1="${x1-nx}" y1="${y1-ny}" x2="${x2-nx}" y2="${y2-ny}"/>${rungs}</g>`}
+    for(const [a,b] of Object.entries(SNK)){const [x1,y1]=xy(+a),[x2,y2]=xy(b),mx=(x1+x2)/2,my=(y1+y2)/2,dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy),nx=-dy/l*l*.18,ny=dx/l*l*.18;const d=`M${x1} ${y1}C${x1+dx*.3+nx} ${y1+dy*.3+ny} ${x1+dx*.7-nx} ${y1+dy*.7-ny} ${x2} ${y2}`;
+      s+=`<g class="snk"><path d="${d}" class="sb"/><path d="${d}" class="sp"/><circle cx="${x1}" cy="${y1}" r="2.6" class="sh"/><circle cx="${x1-.8}" cy="${y1-.8}" r=".5" fill="#fff"/><circle cx="${x1+.8}" cy="${y1-.8}" r=".5" fill="#fff"/></g>`}
+    $('#bd',v).innerHTML=`<div class="ymg">${cells}</div><svg viewBox="0 0 100 100" preserveAspectRatio="none">${s}</svg><i class="tok t0" id="k0"></i><i class="tok t1" id="k1"></i>`}
+  function place(){[0,1].forEach(p=>{const [x,y]=xy(pos[p]),same=pos[0]==pos[1],o=same?(p?2.2:-2.2):0;const k=$('#k'+p,v);k.style.left=(x+o)+'%';k.style.top=(y+o*.4)+'%'});$('#p0',v).textContent=pos[0];$('#p1',v).textContent=pos[1]}
+  const nm=p=>p==0?(mode=='ai'?'Sen':'Kırmızı'):(mode=='ai'?'Telefon':'Sarı');
+  function start(){pos=[1,1];turn=0;busy=false;over=false;$$('#md button',v).forEach(b=>b.className=b.dataset.m==mode?'on':'');$('#n0',v).textContent=nm(0);$('#n1',v).textContent=nm(1);board();place();upd();$('#ms',v).textContent=`${nm(0)} başlar`}
+  function upd(){$('#who',v).textContent=over?'':'Sıra: '+nm(turn);$('#ro',v).disabled=busy||over||(mode=='ai'&&turn==1)}
+  function roll(){if(busy||over)return;busy=true;upd();const r=1+rnd(6);let n=0;const t=setInterval(()=>{$('#dv',v).textContent=1+rnd(6);if(++n>7){clearInterval(t);$('#dv',v).textContent=r;move(r)}},60);leave(()=>clearInterval(t))}
+  function move(r){const p=turn;let steps=[],x=pos[p];for(let k=0;k<r;k++){x=x<100?x+1:x;steps.push(x)}if(pos[p]+r>100){steps=[];x=pos[p];const back=pos[p]+r-100;for(let k=0;k<r-back;k++)steps.push(++x);for(let k=0;k<back;k++)steps.push(--x)}
+    let i=0;const t=setInterval(()=>{if(i>=steps.length){clearInterval(t);after(r);return}pos[p]=steps[i++];place();beep(500+pos[p]*3,.03)},170);leave(()=>clearInterval(t))}
+  function after(r){const p=turn;let msg=`${nm(p)} ${r} attı.`;
+    const jump=()=>{const n=pos[p];if(LAD[n]){pos[p]=LAD[n];msg+=` Merdivenle ${pos[p]}. kareye çıktı!`;}else if(SNK[n]){pos[p]=SNK[n];msg+=` Yılan ${pos[p]}. kareye indirdi.`}};
+    const had=LAD[pos[p]]||SNK[pos[p]];jump();if(had){later(()=>{place();fin()},250)}else fin();
+    function fin(){$('#ms',v).textContent=msg;if(pos[p]==100){over=true;busy=false;$('#ms',v).textContent=`${nm(p)} kazandı!`;if(mode=='ai'&&p==0)store.set('ym:w',store.get('ym:w',0)+1);upd();return}
+      if(r!=6)turn=1-turn;else $('#ms',v).textContent+=' 6 geldi, bir daha atıyor.';busy=false;upd();if(mode=='ai'&&turn==1){busy=true;upd();later(()=>{busy=false;roll()},850)}}}
+  $('#ro',v).onclick=()=>{if(mode=='ai'&&turn==1)return;roll()};
+  $('#md',v).onclick=e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;store.set('ym:m',mode);start()};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- SATRANÇ ---------- */
+function satranc(v){
+  const GL={1:'♟',2:'♞',3:'♝',4:'♜',5:'♛',6:'♚'},VAL=[0,100,320,330,500,900,0],NAMES=['','Piyon','At','Fil','Kale','Vezir','Şah'];
+  const KN=[[-2,-1],[-2,1],[-1,-2],[-1,2],[1,-2],[1,2],[2,-1],[2,1]],KG=[[-1,-1],[-1,0],[-1,1],[0,-1],[0,1],[1,-1],[1,0],[1,1]],BI=[[-1,-1],[-1,1],[1,-1],[1,1]],RO=[[-1,0],[1,0],[0,-1],[0,1]];
+  let mode=store.get('ch:m','ai'),lvl=store.get('ch:l',1),pos,hist,sel,last,over,busy,reps;
+  v.innerHTML=modeSeg(mode,[['ai','Telefona karşı'],['pp','İki kişi']])+`<div class="panel"><div class="stat"><span id="who"></span><span id="cap"></span></div><div class="chb" id="bd"></div><div class="msg" id="ms"></div>
+  <div class="row"><button id="un">Geri al</button><button id="lv"></button><button id="nw" class="pri">Yeni oyun</button></div></div>
+  <p class="note">Beyaz taşlarla sen başlarsın. Bir taşına dokun, gidebileceği kareler işaretlenir, sonra hedef kareye dokun. Rakibin şahını kaçamayacağı şekilde tehdit edersen (şah mat) kazanırsın. Son sıraya ulaşan piyon vezir olur.</p>`;
+  const inB=(r,c)=>r>=0&&r<8&&c>=0&&c<8;
+  function init(){const b=Array(64).fill(0),back=[4,2,3,5,6,3,2,4];for(let c=0;c<8;c++){b[c]=-back[c];b[8+c]=-1;b[48+c]=1;b[56+c]=back[c]}return{b,t:1,cr:15,ep:-1,hm:0}}
+  function attacked(b,sq,by){const r=sq>>3,c=sq&7;const pr=r+(by==1?1:-1);for(const dc of [-1,1])if(inB(pr,c+dc)&&b[pr*8+c+dc]==by*1)return true;
+    for(const [dr,dc] of KN)if(inB(r+dr,c+dc)&&b[(r+dr)*8+c+dc]==by*2)return true;for(const [dr,dc] of KG)if(inB(r+dr,c+dc)&&b[(r+dr)*8+c+dc]==by*6)return true;
+    for(const [dr,dc] of BI){let y=r+dr,x=c+dc;while(inB(y,x)){const p=b[y*8+x];if(p){if(p==by*3||p==by*5)return true;break}y+=dr;x+=dc}}
+    for(const [dr,dc] of RO){let y=r+dr,x=c+dc;while(inB(y,x)){const p=b[y*8+x];if(p){if(p==by*4||p==by*5)return true;break}y+=dr;x+=dc}}return false}
+  function gen(P){const{b,t}=P,M=[];for(let i=0;i<64;i++){const p=b[i];if(!p||Math.sign(p)!=t)continue;const a=Math.abs(p),r=i>>3,c=i&7;
+      const add=(to,x=0)=>{M.push({f:i,t:to,x,cap:Math.abs(b[to])||(x==1?1:0),pc:a})};
+      if(a==1){const d=t==1?-1:1,sr=t==1?6:1,pr=t==1?0:7,f1=(r+d)*8+c;if(inB(r+d,c)&&!b[f1]){add(f1,r+d==pr?3:0);if(r==sr&&!b[(r+2*d)*8+c])add((r+2*d)*8+c)}
+        for(const dc of [-1,1]){if(!inB(r+d,c+dc))continue;const to=(r+d)*8+c+dc;if(b[to]&&Math.sign(b[to])==-t)add(to,r+d==pr?3:0);else if(to==P.ep)add(to,1)}}
+      else if(a==2||a==6){for(const [dr,dc] of a==2?KN:KG){if(!inB(r+dr,c+dc))continue;const to=(r+dr)*8+c+dc;if(!b[to]||Math.sign(b[to])==-t)add(to)}
+        if(a==6){if(t==1&&i==60){if(P.cr&1&&!b[61]&&!b[62]&&b[63]==4&&!attacked(b,60,-1)&&!attacked(b,61,-1)&&!attacked(b,62,-1))add(62,2);if(P.cr&2&&!b[59]&&!b[58]&&!b[57]&&b[56]==4&&!attacked(b,60,-1)&&!attacked(b,59,-1)&&!attacked(b,58,-1))add(58,2)}
+          if(t==-1&&i==4){if(P.cr&4&&!b[5]&&!b[6]&&b[7]==-4&&!attacked(b,4,1)&&!attacked(b,5,1)&&!attacked(b,6,1))add(6,2);if(P.cr&8&&!b[3]&&!b[2]&&!b[1]&&b[0]==-4&&!attacked(b,4,1)&&!attacked(b,3,1)&&!attacked(b,2,1))add(2,2)}}}
+      else{for(const [dr,dc] of a==3?BI:a==4?RO:BI.concat(RO)){let y=r+dr,x=c+dc;while(inB(y,x)){const to=y*8+x;if(b[to]){if(Math.sign(b[to])==-t)add(to);break}add(to);y+=dr;x+=dc}}}}return M}
+  function make(P,m){const b=P.b.slice(),p=b[m.f];b[m.t]=p;b[m.f]=0;if(m.x==1)b[(m.f>>3)*8+(m.t&7)]=0;if(m.x==2){if(m.t==62){b[61]=b[63];b[63]=0}else if(m.t==58){b[59]=b[56];b[56]=0}else if(m.t==6){b[5]=b[7];b[7]=0}else if(m.t==2){b[3]=b[0];b[0]=0}}if(m.x==3)b[m.t]=5*Math.sign(p);
+    let cr=P.cr;if(Math.abs(p)==6)cr&=p>0?~3:~12;for(const [sq,bit] of [[63,1],[56,2],[7,4],[0,8]])if(m.f==sq||m.t==sq)cr&=~bit;
+    return{b,t:-P.t,cr,ep:Math.abs(p)==1&&Math.abs(m.t-m.f)==16?(m.f+m.t)/2:-1,hm:Math.abs(p)==1||m.cap?0:P.hm+1}}
+  const kingSq=(b,t)=>b.indexOf(6*t);
+  const inCheck=P=>attacked(P.b,kingSq(P.b,P.t),-P.t);
+  function legal(P){return gen(P).filter(m=>{const N=make(P,m);return!attacked(N.b,kingSq(N.b,P.t),-P.t)})}
+  function evalW(b){let s=0;for(let i=0;i<64;i++){const p=b[i];if(!p)continue;const a=Math.abs(p),sg=Math.sign(p),r=i>>3,c=i&7,rr=sg==1?r:7-r;let v=VAL[a];
+      if(a==1)v+=(6-rr)*(6-rr)*2+((c==3||c==4)?(6-rr)*3:0);else if(a==2||a==3)v+=12-(Math.abs(3.5-r)+Math.abs(3.5-c))*4;else if(a==5)v+=4-(Math.abs(3.5-r)+Math.abs(3.5-c));else if(a==6)v+=(rr==7?14:0)-(c>2&&c<6?8:0);else if(a==4&&rr==1)v+=15;s+=sg*v}return s}
+  let nodes=0;
+  function qs(P,al,be,d){nodes++;const st=evalW(P.b)*P.t;if(st>=be)return st;if(st>al)al=st;if(d<=0)return st;
+    const M=gen(P).filter(m=>m.cap).sort((a,b)=>b.cap*10-b.pc-(a.cap*10-a.pc));for(const m of M){const N=make(P,m);if(attacked(N.b,kingSq(N.b,P.t),-P.t))continue;const s=-qs(N,-be,-al,d-1);if(s>=be)return s;if(s>al)al=s}return al}
+  function search(P,d,al,be,ply){nodes++;if(d<=0)return qs(P,al,be,4);const M=legal(P);if(!M.length)return inCheck(P)?-99999+ply:0;
+    M.sort((a,b)=>(b.cap*10-b.pc+(b.x==3?50:0))-(a.cap*10-a.pc+(a.x==3?50:0)));for(const m of M){const s=-search(make(P,m),d-1,-be,-al,ply+1);if(s>=be)return s;if(s>al)al=s}return al}
+  function bestMove(P){const M=legal(P);if(!M.length)return null;const depth=[1,2,3][lvl];nodes=0;let best=[],bv=-1e9;
+    for(const m of shuffle(M)){const s=-search(make(P,m),depth-1,-1e9,1e9,1)+(lvl==0?Math.random()*90:Math.random()*4);if(s>bv){bv=s;best=m}}return best}
+  const key=P=>P.b.join(',')+P.t+P.cr+P.ep;
+  function start(){pos=init();hist=[];sel=-1;last=null;over=false;busy=false;reps={};reps[key(pos)]=1;$$('#md button',v).forEach(b=>b.className=b.dataset.m==mode?'on':'');$('#lv',v).textContent='Zorluk: '+['Kolay','Orta','Zor'][lvl];$('#lv',v).style.display=mode=='ai'?'':'none';$('#ms',v).textContent='';draw()}
+  function draw(){const tg=new Set(sel>=0?legal(pos).filter(m=>m.f==sel).map(m=>m.t):[]),chk=inCheck(pos)?kingSq(pos.b,pos.t):-1;
+    $('#bd',v).innerHTML=pos.b.map((p,i)=>{const r=i>>3,c=i&7;return`<div data-i="${i}" class="${(r+c)%2?'dk':'lt'}${i==sel?' sel':''}${last&&(i==last.f||i==last.t)?' lm':''}${i==chk?' chk':''}${tg.has(i)?(p?' tc':' tg'):''}">${p?`<span class="${p>0?'w':'b'}">${GL[Math.abs(p)]}&#xFE0E;</span>`:''}${c==0?`<em class="rk">${8-r}</em>`:''}${r==7?`<em class="fl">${'abcdefgh'[c]}</em>`:''}</div>`}).join('');
+    const nm=pos.t==1?'Beyaz':'Siyah';$('#who',v).textContent=over?'Oyun bitti':mode=='ai'?(pos.t==1?'Sıra sende (beyaz)':'Telefon düşünüyor…'):'Sıra: '+nm;
+    const mat=t=>pos.b.reduce((s,p)=>s+(Math.sign(p)==t?VAL[Math.abs(p)]:0),0),diff=Math.round((mat(1)-mat(-1))/100);$('#cap',v).textContent=diff?`Malzeme: ${diff>0?'beyaz':'siyah'} +${Math.abs(diff)}`:'Malzeme eşit'}
+  function status(){const M=legal(pos),ck=inCheck(pos);reps[key(pos)]=(reps[key(pos)]||0)+1;const onlyK=pos.b.filter(p=>p&&Math.abs(p)!=6).length==0;
+    if(!M.length){over=true;$('#ms',v).textContent=ck?(pos.t==1?(mode=='ai'?'Şah mat! Telefon kazandı.':'Şah mat! Siyah kazandı.'):(mode=='ai'?'Şah mat! Kazandın!':'Şah mat! Beyaz kazandı.')):'Pat: hamle yok, berabere.';if(ck&&mode=='ai'&&pos.t==-1)store.set('ch:w',store.get('ch:w',0)+1)}
+    else if(onlyK){over=true;$('#ms',v).textContent='Yalnız şahlar kaldı, berabere.'}else if(reps[key(pos)]>=3){over=true;$('#ms',v).textContent='Aynı durum üç kez oldu, berabere.'}else if(pos.hm>=100){over=true;$('#ms',v).textContent='50 hamlede taş alınmadı, berabere.'}
+    else $('#ms',v).textContent=ck?'Şah!':''}
+  function doMove(m){hist.push({pos,last,reps:{...reps}});pos=make(pos,m);last=m;sel=-1;status();draw();if(!over&&mode=='ai'&&pos.t==-1){busy=true;draw();later(()=>{const bm=bestMove(pos);busy=false;if(bm)doMove(bm)},60)}}
+  $('#bd',v).onclick=e=>{const d=e.target.closest('[data-i]');if(!d||over||busy)return;if(mode=='ai'&&pos.t==-1)return;const i=+d.dataset.i,p=pos.b[i];
+    if(sel>=0){const m=legal(pos).find(x=>x.f==sel&&x.t==i);if(m){doMove(m);return}}
+    if(p&&Math.sign(p)==pos.t){sel=sel==i?-1:i;if(sel>=0&&!legal(pos).some(x=>x.f==sel))toast(NAMES[Math.abs(p)]+' şu an hamle yapamaz')}else sel=-1;draw()};
+  $('#un',v).onclick=()=>{if(busy)return;let n=mode=='ai'?2:1;if(mode=='ai'&&pos.t==1&&hist.length%2==1)n=1;while(n--&&hist.length){const h=hist.pop();pos=h.pos;last=h.last;reps=h.reps}over=false;sel=-1;$('#ms',v).textContent='';draw()};
+  $('#lv',v).onclick=()=>{lvl=(lvl+1)%3;store.set('ch:l',lvl);$('#lv',v).textContent='Zorluk: '+['Kolay','Orta','Zor'][lvl]};
+  $('#md',v).onclick=e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;store.set('ch:m',mode);start()};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- DOKUZ TAŞ ---------- */
+function dokuztas(v){
+  const P=[[0,0],[3,0],[6,0],[1,1],[3,1],[5,1],[2,2],[3,2],[4,2],[0,3],[1,3],[2,3],[4,3],[5,3],[6,3],[2,4],[3,4],[4,4],[1,5],[3,5],[5,5],[0,6],[3,6],[6,6]];
+  const M=[[0,1,2],[3,4,5],[6,7,8],[9,10,11],[12,13,14],[15,16,17],[18,19,20],[21,22,23],[0,9,21],[3,10,18],[6,11,15],[1,4,7],[16,19,22],[8,12,17],[5,13,20],[2,14,23]];
+  const ADJ=P.map(()=>[]);M.forEach(([a,b,c])=>{ADJ[a].push(b);ADJ[b].push(a,c);ADJ[c].push(b)});
+  let mode=store.get('dt:m','ai'),b,hand,turn,rem,sel,over,busy;
+  v.innerHTML=modeSeg(mode,[['ai','Telefona karşı'],['pp','İki kişi']])+`<div class="panel"><div class="stat"><span><i class="dot" style="background:#f4f1ea;border:2px solid #555"></i><span id="n1">Sen</span> <b id="c1"></b></span><span id="who"></span><span><i class="dot" style="background:#1d2233"></i><span id="n2">Telefon</span> <b id="c2"></b></span></div>
+  <svg class="mor" id="bd" viewBox="-0.7 -0.7 7.4 7.4"></svg><div class="msg" id="ms"></div><div class="row"><button id="nw" class="pri">Yeni oyun</button></div></div>
+  <p class="note">Önce sırayla 9'ar taşınızı boş noktalara koyun. Sonra taşlar çizgi boyunca yandaki boş noktaya gider. Bir çizgide üç taşını yan yana getirirsen rakibin bir taşını alırsın. 3 taşı kalan oyuncu taşlarını istediği boş noktaya uçurabilir. 2 taşı kalan ya da hamlesi kalmayan kaybeder.</p>`;
+  const cnt=(bb,p,h)=>bb.filter(x=>x==p).length+h[p];
+  const inMill=(bb,i)=>bb[i]&&M.some(m=>m.includes(i)&&m.every(k=>bb[k]==bb[i]));
+  const removable=(bb,o)=>{const all=bb.map((x,i)=>x==o?i:-1).filter(i=>i>=0),free=all.filter(i=>!inMill(bb,i));return free.length?free:all};
+  function moves(bb,p,h){if(h[p]>0)return bb.map((x,i)=>x?null:[-1,i]).filter(Boolean);const mine=bb.map((x,i)=>x==p?i:-1).filter(i=>i>=0),fly=mine.length==3,out=[];
+    for(const f of mine)for(const t of fly?bb.map((x,i)=>x?-1:i).filter(i=>i>=0):ADJ[f])if(!bb[t])out.push([f,t]);return out}
+  const nm=p=>p==1?(mode=='ai'?'Sen':'Beyaz'):(mode=='ai'?'Telefon':'Siyah');
+  function start(){b=Array(24).fill(0);hand=[0,9,9];turn=1;rem=false;sel=-1;over=false;busy=false;$$('#md button',v).forEach(x=>x.className=x.dataset.m==mode?'on':'');$('#n1',v).textContent=nm(1);$('#n2',v).textContent=nm(2);$('#ms',v).textContent='Taşını boş bir noktaya koy';draw()}
+  function draw(){const L=[[0,0,6,0],[6,0,6,6],[6,6,0,6],[0,6,0,0],[1,1,5,1],[5,1,5,5],[5,5,1,5],[1,5,1,1],[2,2,4,2],[4,2,4,4],[4,4,2,4],[2,4,2,2],[3,0,3,2],[3,4,3,6],[0,3,2,3],[4,3,6,3]];
+    const can=new Set();if(!over&&!busy&&!(mode=='ai'&&turn==2)){if(rem)removable(b,3-turn).forEach(i=>can.add(i));else{const mv=moves(b,turn,hand);if(hand[turn]>0)mv.forEach(([f,t])=>can.add(t));else if(sel>=0)mv.filter(m=>m[0]==sel).forEach(m=>can.add(m[1]));else mv.forEach(m=>can.add(m[0]))}}
+    $('#bd',v).innerHTML=`<rect x="-.55" y="-.55" width="7.1" height="7.1" rx=".35" class="wood"/>`+L.map(l=>`<line x1="${l[0]}" y1="${l[1]}" x2="${l[2]}" y2="${l[3]}"/>`).join('')+
+      P.map(([x,y],i)=>`<g data-i="${i}" role="button" aria-label="Nokta ${i+1}"><circle cx="${x}" cy="${y}" r=".42" fill="transparent"/>${b[i]?`<circle cx="${x}" cy="${y}" r=".34" class="pc p${b[i]}${i==sel?' sel':''}${rem&&can.has(i)?' rm':''}"/>`:`<circle cx="${x}" cy="${y}" r=".11" class="pt${can.has(i)?' cn':''}"/>`}${!b[i]&&can.has(i)?`<circle cx="${x}" cy="${y}" r=".2" class="hint"/>`:''}</g>`).join('');
+    $('#c1',v).textContent=`${b.filter(x=>x==1).length}${hand[1]?' (+'+hand[1]+')':''}`;$('#c2',v).textContent=`${b.filter(x=>x==2).length}${hand[2]?' (+'+hand[2]+')':''}`;$('#who',v).textContent=over?'':'Sıra: '+nm(turn)}
+  function after(i){if(inMill(b,i)&&removable(b,3-turn).length){rem=true;$('#ms',v).textContent=turn==1||mode=='pp'?`${nm(turn)} üçlü yaptı! Rakibin bir taşını seç`:'Telefon üçlü yaptı';draw();if(mode=='ai'&&turn==2)later(aiRemove,700);return}endTurn()}
+  function endTurn(){rem=false;sel=-1;const o=3-turn;if(hand[1]+hand[2]==0||hand[o]==0){if(cnt(b,o,hand)<3||!moves(b,o,hand).length){over=true;draw();$('#ms',v).textContent=`${nm(turn)} kazandı!`+(cnt(b,o,hand)<3?'':' Rakibin hamlesi kalmadı.');if(mode=='ai'&&turn==1)store.set('dt:w',store.get('dt:w',0)+1);return}}
+    turn=o;$('#ms',v).textContent=hand[turn]?`${nm(turn)}: taş koy (${hand[turn]} kaldı)`:(b.filter(x=>x==turn).length==3?`${nm(turn)}: 3 taşın kaldı, istediğin yere uçabilirsin`:`${nm(turn)}: bir taşını yandaki boş noktaya kaydır`);draw();if(mode=='ai'&&turn==2){busy=true;draw();later(aiMove,650)}}
+  function act(f,t){if(f<0){b[t]=turn;hand[turn]--}else{b[t]=b[f];b[f]=0}sel=-1;after(t)}
+  function wouldMill(bb,t,p,from=-1){const c=bb.slice();if(from>=0)c[from]=0;c[t]=p;return inMill(c,t)}
+  function aiMove(){busy=false;const mv=moves(b,2,hand);let best=null,bv=-1e9;
+    for(const [f,t] of shuffle(mv)){let s=Math.random()*2;if(wouldMill(b,t,2,f))s+=100;const oppCan=hand[1]>0||b.filter(x=>x==1).length==3;
+      if(wouldMill(b,t,1)&&(oppCan||ADJ[t].some(k=>b[k]==1&&!M.some(m=>m.includes(k)&&m.includes(t)&&m.every(q=>q==k||q==t||b[q]==1)===false))))s+=55;
+      if(f>=0&&ADJ[f].some(k=>b[k]==1)&&wouldMill(b,f,1,-1))s-=40;
+      for(const m of M)if(m.includes(t)){const o=m.filter(k=>k!=t);const mine=o.filter(k=>b[k]==2&&k!=f).length,emp=o.filter(k=>!b[k]||k==f).length;if(mine==1&&emp==1)s+=8}
+      if(s>bv){bv=s;best=[f,t]}}if(best)act(best[0],best[1])}
+  function aiRemove(){const R=removable(b,1);let best=R[0],bv=-1;for(const i of R){let s=Math.random();for(const m of M)if(m.includes(i)){const o=m.filter(k=>k!=i);if(o.filter(k=>b[k]==1).length==1&&o.some(k=>!b[k]))s+=5}if(s>bv){bv=s;best=i}}b[best]=0;$('#ms',v).textContent='Telefon bir taşını aldı';endTurn()}
+  $('#bd',v).onclick=e=>{const g=e.target.closest('[data-i]');if(!g||over||busy||(mode=='ai'&&turn==2))return;const i=+g.dataset.i;
+    if(rem){if(removable(b,3-turn).includes(i)){b[i]=0;endTurn()}else toast(b[i]==3-turn?'Üçlüdeki taş alınamaz, başka bir taş seç':'Rakibin bir taşını seç');return}
+    if(hand[turn]>0){if(!b[i])act(-1,i);return}
+    if(b[i]==turn){sel=sel==i?-1:i;draw();return}
+    if(sel>=0&&!b[i]){const ok=moves(b,turn,hand).some(m=>m[0]==sel&&m[1]==i);if(ok)act(sel,i);else toast('Yalnız çizgiyle bağlı boş noktaya gidebilirsin')}};
+  $('#md',v).onclick=e=>{const x=e.target.closest('button');if(!x)return;mode=x.dataset.m;store.set('dt:m',mode);start()};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- ÜÇ TAŞ ---------- */
+function uctas(v){
+  const ADJ=[[1,3,4],[0,2,4],[1,5,4],[0,6,4],[0,1,2,3,5,6,7,8],[2,8,4],[3,7,4],[6,8,4],[7,5,4]],W=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+  let mode=store.get('ut:m','ai'),hard=store.get('ut:h',1),b,turn,sel,over,busy,mv,starter=1;
+  v.innerHTML=modeSeg(mode,[['ai','Telefona karşı'],['pp','İki kişi']])+`<div class="panel"><div class="stat"><span><i class="dot" style="background:#e8432a"></i><span id="n1">Sen</span></span><span id="who"></span><span><i class="dot" style="background:#2350c4"></i><span id="n2">Telefon</span></span></div>
+  <svg class="mor u3" id="bd" viewBox="-0.6 -0.6 3.2 3.2"></svg><div class="msg" id="ms"></div><div class="row"><button id="lv"></button><button id="nw" class="pri">Yeni oyun</button></div></div>
+  <p class="note">Önce sırayla 3'er taşınızı boş noktalara koyun. Sonra her hamlede bir taşını çizgi boyunca yandaki boş noktaya kaydır. Yatay, dikey ya da çapraz üç taşını aynı çizgiye dizen kazanır.</p>`;
+  const won=(bb,p)=>W.some(l=>l.every(k=>bb[k]==p));
+  const placed=(bb,p)=>bb.filter(x=>x==p).length;
+  function moves(bb,p){if(placed(bb,p)<3)return bb.map((x,i)=>x?null:[-1,i]).filter(Boolean);const o=[];bb.forEach((x,i)=>{if(x==p)ADJ[i].forEach(t=>{if(!bb[t])o.push([i,t])})});return o}
+  const apply=(bb,[f,t],p)=>{const c=bb.slice();if(f>=0)c[f]=0;c[t]=p;return c};
+  const memo=new Map();
+  function nega(bb,p,d){const k=bb.join('')+p+d;if(memo.has(k))return memo.get(k);let best=-1e9;const M=moves(bb,p);if(!M.length)return 0;
+    for(const m of M){const c=apply(bb,m,p);const s=won(c,p)?100+d:d<=0?0:-nega(c,3-p,d-1);if(s>best)best=s}memo.set(k,best);return best}
+  const nm=p=>p==1?(mode=='ai'?'Sen':'Kırmızı'):(mode=='ai'?'Telefon':'Mavi');
+  function start(){b=Array(9).fill(0);turn=starter;sel=-1;over=false;busy=false;mv=0;$$('#md button',v).forEach(x=>x.className=x.dataset.m==mode?'on':'');$('#n1',v).textContent=nm(1);$('#n2',v).textContent=nm(2);$('#lv',v).textContent='Zorluk: '+(hard?'Zor':'Kolay');$('#lv',v).style.display=mode=='ai'?'':'none';$('#ms',v).textContent=`${nm(turn)} başlar: taş koy`;draw();if(mode=='ai'&&turn==2){busy=true;draw();later(ai,600)}}
+  function draw(){const XY=i=>[i%3,(i/3)|0],can=new Set();if(!over&&!busy&&!(mode=='ai'&&turn==2)){const M=moves(b,turn);M.forEach(([f,t])=>{if(f<0)can.add(t);else if(sel<0)can.add(f);else if(f==sel)can.add(t)})}
+    $('#bd',v).innerHTML=`<rect x="-.45" y="-.45" width="2.9" height="2.9" rx=".25" class="wood"/>`+[[0,0,2,0],[0,1,2,1],[0,2,2,2],[0,0,0,2],[1,0,1,2],[2,0,2,2],[0,0,2,2],[2,0,0,2]].map(l=>`<line x1="${l[0]}" y1="${l[1]}" x2="${l[2]}" y2="${l[3]}"/>`).join('')+
+      b.map((x,i)=>{const [cx,cy]=XY(i);return`<g data-i="${i}" role="button" aria-label="Nokta ${i+1}"><circle cx="${cx}" cy="${cy}" r=".38" fill="transparent"/>${x?`<circle cx="${cx}" cy="${cy}" r=".3" class="pc q${x}${i==sel?' sel':''}"/>`:`<circle cx="${cx}" cy="${cy}" r=".09" class="pt"/>`}${!x&&can.has(i)?`<circle cx="${cx}" cy="${cy}" r=".17" class="hint"/>`:''}</g>`}).join('');
+    $('#who',v).textContent=over?'':'Sıra: '+nm(turn)}
+  function act(m){b=apply(b,m,turn);sel=-1;mv++;if(won(b,turn)){over=true;draw();$('#ms',v).textContent=`${nm(turn)} kazandı!`;if(mode=='ai'&&turn==1)store.set('ut:w',store.get('ut:w',0)+1);starter=3-starter;return}
+    if(mv>=60){over=true;draw();$('#ms',v).textContent='60 hamlede kimse kazanamadı, berabere';starter=3-starter;return}
+    turn=3-turn;if(!moves(b,turn).length){$('#ms',v).textContent=`${nm(turn)} hamle yapamıyor, sıra geçti`;turn=3-turn}else $('#ms',v).textContent=placed(b,turn)<3?`${nm(turn)}: taş koy`:`${nm(turn)}: bir taşını kaydır`;draw();if(mode=='ai'&&turn==2){busy=true;draw();later(ai,550)}}
+  function ai(){busy=false;const M=shuffle(moves(b,2));let best=M[0],bv=-1e9;if(!hard&&Math.random()<.45)best=pick(M);else{memo.clear();for(const m of M){const c=apply(b,m,2);const s=won(c,2)?1000:-nega(c,1,7);if(s>bv){bv=s;best=m}}}act(best)}
+  $('#bd',v).onclick=e=>{const g=e.target.closest('[data-i]');if(!g||over||busy||(mode=='ai'&&turn==2))return;const i=+g.dataset.i,M=moves(b,turn);
+    if(placed(b,turn)<3){if(!b[i])act([-1,i]);return}if(b[i]==turn){sel=sel==i?-1:i;draw();return}if(sel>=0){const m=M.find(x=>x[0]==sel&&x[1]==i);if(m)act(m);else toast('Yalnız çizgiyle bağlı boş noktaya gidebilirsin')}};
+  $('#lv',v).onclick=()=>{hard=hard?0:1;store.set('ut:h',hard);$('#lv',v).textContent='Zorluk: '+(hard?'Zor':'Kolay')};
+  $('#md',v).onclick=e=>{const x=e.target.closest('button');if(!x)return;mode=x.dataset.m;store.set('ut:m',mode);start()};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- KİBRİT OYUNU ---------- */
+function kibrit(v){
+  let mode=store.get('kb:m','ai'),lvl=store.get('kb:l',1),rows,turn,selR,selN,over,busy,starter=0;
+  v.innerHTML=modeSeg(mode,[['ai','Telefona karşı'],['pp','İki kişi']])+`<div class="panel"><div class="stat"><span id="who"></span><span>Kalan <b id="lf"></b></span></div><div class="mat" id="bd"></div><div class="msg" id="ms"></div>
+  <div class="row"><button id="tk" class="pri">Seçilenleri al</button></div><div class="row" style="margin-top:8px"><button id="lv"></button><button id="nw">Yeni oyun</button></div></div>
+  <p class="note">Sırayla tek bir sıradan istediğin kadar kibrit al: bir sıradaki bir kibrite dokununca o kibrit ve sağındakiler seçilir. Son kibriti almak zorunda kalan kaybeder.</p>`;
+  const memo=new Map();
+  function win(s){const k=s.slice().sort().join(',');if(memo.has(k))return memo.get(k);if(s.every(x=>!x)){memo.set(k,true);return true}let r=false;for(let i=0;i<s.length&&!r;i++)for(let n=1;n<=s[i];n++){const t=s.slice();t[i]-=n;if(!win(t)){r=true;break}}memo.set(k,r);return r}
+  const nm=p=>p==0?(mode=='ai'?'Sen':'1. oyuncu'):(mode=='ai'?'Telefon':'2. oyuncu');
+  function start(){rows=[1,3,5,7];turn=starter;selR=-1;selN=0;over=false;busy=false;$$('#md button',v).forEach(x=>x.className=x.dataset.m==mode?'on':'');$('#lv',v).textContent='Zorluk: '+['Kolay','Orta','Zor'][lvl];$('#lv',v).style.display=mode=='ai'?'':'none';$('#ms',v).textContent=`${nm(turn)} başlar`;draw();if(mode=='ai'&&turn==1)aiGo()}
+  function draw(){$('#bd',v).innerHTML=rows.map((n,r)=>`<div class="mrow">${[...Array(n)].map((_,k)=>`<button class="mt${r==selR&&k>=n-selN?' s':''}" data-r="${r}" data-k="${k}" aria-label="${r+1}. sıra, ${k+1}. kibrit"><i></i></button>`).join('')}</div>`).join('');
+    $('#lf',v).textContent=rows.reduce((a,b)=>a+b,0);$('#who',v).textContent=over?'':'Sıra: '+nm(turn);$('#tk',v).disabled=!selN||over||busy;$('#tk',v).textContent=selN?`${selN} kibrit al`:'Seçilenleri al'}
+  function take(r,n){rows[r]-=n;selR=-1;selN=0;const left=rows.reduce((a,b)=>a+b,0);
+    if(!left){over=true;const w=1-turn;$('#ms',v).textContent=`${nm(turn)} son kibriti aldı. ${nm(w)} kazandı!`;if(mode=='ai'&&w==0)store.set('kb:w',store.get('kb:w',0)+1);starter=1-starter;draw();return}
+    turn=1-turn;draw();if(mode=='ai'&&turn==1)aiGo();else $('#ms',v).textContent=`${nm(turn)}: kibrit seç`}
+  function aiGo(){busy=true;draw();$('#ms',v).textContent='Telefon düşünüyor…';later(()=>{busy=false;const opt=[];for(let i=0;i<4;i++)for(let n=1;n<=rows[i];n++){const t=rows.slice();t[i]-=n;opt.push([i,n,!win(t)])}
+      const good=opt.filter(o=>o[2]),useBest=Math.random()<[.35,.75,1][lvl];const m=good.length&&useBest?pick(good):pick(opt.filter(o=>!(rows.reduce((a,b)=>a+b,0)>1&&o[1]==rows.reduce((a,b)=>a+b,0)))||opt);
+      selR=m[0];selN=m[1];draw();later(()=>{$('#ms',v).textContent=`Telefon ${m[0]+1}. sıradan ${m[1]} kibrit aldı`;take(m[0],m[1])},550)},500)}
+  $('#bd',v).onclick=e=>{const b=e.target.closest('[data-r]');if(!b||over||busy||(mode=='ai'&&turn==1))return;const r=+b.dataset.r,k=+b.dataset.k,n=rows[r]-k;if(selR==r&&selN==n){selR=-1;selN=0}else{selR=r;selN=n}draw()};
+  $('#tk',v).onclick=()=>{if(!selN||over||busy)return;take(selR,selN)};
+  $('#lv',v).onclick=()=>{lvl=(lvl+1)%3;store.set('kb:l',lvl);$('#lv',v).textContent='Zorluk: '+['Kolay','Orta','Zor'][lvl]};
+  $('#md',v).onclick=e=>{const x=e.target.closest('button');if(!x)return;mode=x.dataset.m;store.set('kb:m',mode);start()};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- AMİRAL BATTI ---------- */
+function amiral(v){
+  const SH=[['Uçak gemisi',5],['Kruvazör',4],['Muhrip',3],['Denizaltı',3],['Hücumbot',2]];
+  let me,op,myShots,opShots,phase,turn,busy,hunt;
+  v.innerHTML=`<div class="panel"><div class="stat"><span>Senin filon <b id="mf"></b></span><span id="who"></span><span>Düşman <b id="of"></b></span></div>
+  <div class="lbl" id="tl">Düşman denizi</div><div class="sea big" id="os"></div><div class="lbl">Senin denizin</div><div class="sea" id="ms2"></div><div class="msg" id="ms"></div>
+  <div class="row" id="sb"><button id="sh">Gemileri karıştır</button><button id="go" class="pri">Savaşı başlat</button></div><div class="row"><button id="nw">Yeni oyun</button></div></div>
+  <p class="note">Gemilerin rastgele yerleşir, beğenmezsen karıştır. Savaş başlayınca düşman denizinde bir kareye dokunarak ateş et. Beyaz nokta ıska, kırmızı isabet demek. Batan geminin çevresi otomatik işaretlenir, çünkü gemiler birbirine değmez. Bütün düşman gemilerini önce batıran kazanır.</p>`;
+  function fleet(){for(;;){const g=Array(100).fill(-1),ships=[];let ok=true;for(let s=0;s<SH.length&&ok;s++){let placed=false;for(let t=0;t<200&&!placed;t++){const hz=Math.random()<.5,L=SH[s][1],r=rnd(hz?10:11-L),c=rnd(hz?11-L:10),cells=[...Array(L)].map((_,k)=>hz?r*10+c+k:(r+k)*10+c);
+          if(cells.every(i=>{const y=(i/10)|0,x=i%10;for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const yy=y+dy,xx=x+dx;if(yy>=0&&yy<10&&xx>=0&&xx<10&&g[yy*10+xx]>=0)return false}return true})){cells.forEach(i=>g[i]=s);ships.push({cells,hits:0});placed=true}}if(!placed)ok=false}if(ok)return{g,ships}}}
+  function start(){me=fleet();op=fleet();myShots=Array(100).fill(0);opShots=Array(100).fill(0);phase='set';turn=0;busy=false;hunt=[];$('#sb',v).style.display='flex';$('#ms',v).textContent='Gemilerini yerleştir, sonra savaşı başlat';draw()}
+  const alive=f=>f.ships.filter(s=>s.hits<s.cells.length).length;
+  function draw(){$('#mf',v).textContent=alive(me)+' gemi';$('#of',v).textContent=alive(op)+' gemi';$('#who',v).textContent=phase=='play'?(turn==0?'Sıra sende':'Telefon ateş ediyor'):'';
+    $('#os',v).innerHTML=myShots.map((s,i)=>{const sunk=s==2&&op.ships[op.g[i]].hits==op.ships[op.g[i]].cells.length;return`<div data-i="${i}" class="${s==1?'m':s==2?(sunk?'k':'h'):''}${phase=='over'&&!s&&op.g[i]>=0?' rv':''}"></div>`}).join('');
+    $('#ms2',v).innerHTML=opShots.map((s,i)=>{const sh=me.g[i]>=0;return`<div class="${sh?'s':''}${s==1?' m':s==2?' h':''}"></div>`}).join('');$('#os',v).classList.toggle('off',phase!='play'||turn!=0||busy);$('#tl',v).style.display='';}
+  function fire(shots,f,i,who){const s=f.g[i];if(s<0){shots[i]=1;return{hit:false}}shots[i]=2;const sh=f.ships[s];sh.hits++;if(sh.hits==sh.cells.length){sh.cells.forEach(k=>{const y=(k/10)|0,x=k%10;for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const yy=y+dy,xx=x+dx;if(yy>=0&&yy<10&&xx>=0&&xx<10&&!shots[yy*10+xx])shots[yy*10+xx]=1}});return{hit:true,sunk:SH[s][0]}}return{hit:true}}
+  function check(){if(!alive(op)){phase='over';$('#ms',v).textContent='Bütün düşman gemileri battı. Kazandın!';store.set('ab:w',store.get('ab:w',0)+1);draw();return true}if(!alive(me)){phase='over';$('#ms',v).textContent='Filon battı. Telefon kazandı.';draw();return true}return false}
+  function aiShot(){const unk=i=>!opShots[i];let i=-1;const open=[...Array(100).keys()].filter(k=>opShots[k]==2&&me.ships[me.g[k]].hits<me.ships[me.g[k]].cells.length);
+    if(open.length){const nb=k=>{const y=(k/10)|0,x=k%10;return[[y-1,x],[y+1,x],[y,x-1],[y,x+1]].filter(([a,b])=>a>=0&&a<10&&b>=0&&b<10).map(([a,b])=>a*10+b)};let cand=[];
+      if(open.length>=2){const hz=open.every(k=>((k/10)|0)==((open[0]/10)|0));const s=open.slice().sort((a,b)=>a-b);const step=hz?1:10;const ends=[s[0]-step,s[s.length-1]+step].filter(k=>k>=0&&k<100&&(!hz||((k/10)|0)==((s[0]/10)|0))&&unk(k));cand=ends}
+      if(!cand.length)cand=open.flatMap(nb).filter(unk);if(cand.length)i=pick(cand)}
+    if(i<0){const par=[...Array(100).keys()].filter(k=>unk(k)&&(((k/10)|0)+k%10)%2==0);i=pick(par.length?par:[...Array(100).keys()].filter(unk))}
+    const r=fire(opShots,me,i);$('#ms',v).textContent=r.sunk?`Telefon senin ${r.sunk} gemini batırdı!`:r.hit?'Telefon isabet ettirdi!':'Telefon ıskaladı. Sıra sende';draw();if(check())return;turn=0;busy=false;draw()}
+  $('#os',v).onclick=e=>{const d=e.target.closest('[data-i]');if(!d||phase!='play'||turn!=0||busy)return;const i=+d.dataset.i;if(myShots[i])return;const r=fire(myShots,op,i);
+    $('#ms',v).textContent=r.sunk?`${r.sunk} batırıldı!`:r.hit?'İsabet!':'Iska';beep(r.hit?660:220,.08);draw();if(check())return;turn=1;busy=true;draw();later(aiShot,750)};
+  $('#sh',v).onclick=()=>{if(phase!='set')return;me=fleet();draw()};
+  $('#go',v).onclick=()=>{if(phase!='set')return;phase='play';$('#sb',v).style.display='none';$('#ms',v).textContent='Düşman denizinde bir kareye dokunarak ateş et';draw()};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- HEX ---------- */
+function hex(v){
+  let mode=store.get('hx:m','ai'),N=store.get('hx:n',7),b,turn,over,busy,lastI=-1;
+  v.innerHTML=modeSeg(mode,[['ai','Telefona karşı'],['pp','İki kişi']])+`<div class="panel"><div class="stat"><span><i class="dot" style="background:#e8432a"></i><span id="n1">Sen</span>: üst ↔ alt</span><span><i class="dot" style="background:#2350c4"></i><span id="n2">Telefon</span>: sol ↔ sağ</span></div><svg class="hx" id="bd"></svg><div class="msg" id="ms"></div>
+  <div class="row"><button id="sz"></button><button id="nw" class="pri">Yeni oyun</button></div></div>
+  <p class="note">Sırayla boş altıgenlere taş koyun. Kırmızı üst ve alt kenarı, mavi sol ve sağ kenarı kendi taşlarıyla birleştirmeye çalışır. Bu oyunda berabere yoktur, biri mutlaka kazanır.</p>`;
+  const S3=Math.sqrt(3),cxy=(r,c)=>[S3*(c+r/2),1.5*r];
+  const NB=(r,c)=>[[r-1,c],[r-1,c+1],[r,c-1],[r,c+1],[r+1,c-1],[r+1,c]].filter(([y,x])=>y>=0&&y<N&&x>=0&&x<N);
+  function dist(bb,p){const D=Array(N*N).fill(1e9),dq=[];const cost=i=>bb[i]==p?0:bb[i]?1e9:1;
+    for(let k=0;k<N;k++){const i=p==1?k:k*N;const c=cost(i);if(c<1e9){D[i]=c;dq.push(i)}}
+    while(dq.length){dq.sort((a,b)=>D[a]-D[b]);const i=dq.shift(),r=(i/N)|0,c=i%N;if((p==1&&r==N-1)||(p==2&&c==N-1))return D[i];for(const [y,x] of NB(r,c)){const j=y*N+x,cc=cost(j);if(cc>=1e9)continue;if(D[i]+cc<D[j]){D[j]=D[i]+cc;dq.push(j)}}}return 1e9}
+  const winner=bb=>dist(bb,1)==0?1:dist(bb,2)==0?2:0;
+  const nm=p=>p==1?(mode=='ai'?'Sen':'Kırmızı'):(mode=='ai'?'Telefon':'Mavi');
+  function start(){b=Array(N*N).fill(0);turn=1;over=false;busy=false;lastI=-1;$$('#md button',v).forEach(x=>x.className=x.dataset.m==mode?'on':'');$('#n1',v).textContent=nm(1);$('#n2',v).textContent=nm(2);$('#sz',v).textContent=`Tahta: ${N}×${N}`;$('#ms',v).textContent=`${nm(1)} başlar`;draw()}
+  function draw(){const [x0]=cxy(0,0),[x1]=cxy(N-1,N-1);const pad=1.6,minX=-S3/2-pad,maxX=S3*(N-1+(N-1)/2)+S3/2+pad,minY=-1-pad,maxY=1.5*(N-1)+1+pad;const svg=$('#bd',v);svg.setAttribute('viewBox',`${minX} ${minY} ${maxX-minX} ${maxY-minY}`);
+    const hp=(x,y,s=.96)=>[...Array(6)].map((_,k)=>{const a=Math.PI/180*(60*k+30);return(x+s*Math.cos(a)).toFixed(3)+','+(y+s*Math.sin(a)).toFixed(3)}).join(' ');
+    const [ax,ay]=cxy(0,0),[bx]=cxy(0,N-1),[cx2,cy2]=cxy(N-1,0),[dx,dy]=cxy(N-1,N-1);
+    let h=`<line x1="${ax-.6}" y1="${ay-1.25}" x2="${bx+.6}" y2="${ay-1.25}" class="e1"/><line x1="${cx2-.6}" y1="${cy2+1.25}" x2="${dx+.6}" y2="${dy+1.25}" class="e1"/><line x1="${ax-1.2}" y1="${ay-.4}" x2="${cx2-1.2}" y2="${cy2+.4}" class="e2"/><line x1="${bx+1.2}" y1="${ay-.4}" x2="${dx+1.2}" y2="${dy+.4}" class="e2"/>`;
+    for(let r=0;r<N;r++)for(let c=0;c<N;c++){const i=r*N+c,[x,y]=cxy(r,c);h+=`<polygon data-i="${i}" points="${hp(x,y)}" class="${b[i]?'p'+b[i]:'em'}${i==lastI?' ls':''}" role="button" aria-label="Satır ${r+1}, sütun ${c+1}"/>`}
+    svg.innerHTML=h;$('#ms',v).dataset.t=turn}
+  function play(i){b[i]=turn;lastI=i;const w=winner(b);if(w){over=true;draw();$('#ms',v).textContent=`${nm(w)} kazandı!`;if(mode=='ai'&&w==1)store.set('hx:w',store.get('hx:w',0)+1);return}turn=3-turn;draw();$('#ms',v).textContent='Sıra: '+nm(turn);if(mode=='ai'&&turn==2){busy=true;later(ai,300)}}
+  function score(bb,i,p){const c=bb.slice();c[i]=p;return dist(c,3-p)-dist(c,p)}
+  function ai(){busy=false;const E=b.map((x,i)=>x?-1:i).filter(i=>i>=0);if(E.length==N*N-1&&!b[((N/2)|0)*N+((N/2)|0)]){play(((N/2)|0)*N+((N/2)|0));return}
+    const sc=E.map(i=>{const r=(i/N)|0,c=i%N;return[i,score(b,i,2)*1.0+(score(b,i,1)>0?0:0)-(Math.abs(r-(N-1)/2)+Math.abs(c-(N-1)/2))*.02+Math.random()*.05]}).sort((a,b)=>b[1]-a[1]).slice(0,8);
+    let best=sc[0][0],bv=-1e9;for(const [i] of sc){const c=b.slice();c[i]=2;if(dist(c,2)==0){best=i;break}const E2=c.map((x,k)=>x?-1:k).filter(k=>k>=0);let worst=1e9;
+      const top=E2.map(k=>[k,score(c,k,1)]).sort((a,b)=>b[1]-a[1]).slice(0,6);for(const [k] of top){const c2=c.slice();c2[k]=1;const s=dist(c2,1)-dist(c2,2);if(s<worst)worst=s}if(worst>bv){bv=worst;best=i}}
+    play(best)}
+  $('#bd',v).onclick=e=>{const p=e.target.closest('[data-i]');if(!p||over||busy||(mode=='ai'&&turn==2))return;const i=+p.dataset.i;if(b[i])return;play(i)};
+  $('#sz',v).onclick=()=>{N=N==7?9:N==9?11:7;store.set('hx:n',N);start()};
+  $('#md',v).onclick=e=>{const x=e.target.closest('button');if(!x)return;mode=x.dataset.m;store.set('hx:m',mode);start()};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- SÜPER XOX ---------- */
+function superxox(v){
+  const L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+  let mode=store.get('sx:m','ai'),lvl=store.get('sx:l',1),st,over,busy,lastM=-1;
+  v.innerHTML=modeSeg(mode,[['ai','Telefona karşı'],['pp','İki kişi']])+`<div class="panel"><div class="stat"><span>X <b id="cx"></b></span><span id="who"></span><span>O <b id="co"></b></span></div><div class="ux" id="bd"></div><div class="msg" id="ms"></div>
+  <div class="row"><button id="lv"></button><button id="nw" class="pri">Yeni oyun</button></div></div>
+  <p class="note">9 küçük XOX tahtası var. Küçük bir tahtayı kazanan o büyük kareyi alır. Hangi kareye oynarsan rakip, büyük tahtada o konumdaki küçük tahtaya oynamak zorundadır. O tahta bitmişse istediği yere oynar. Büyük tahtada üç kareyi yan yana getiren kazanır.</p>`;
+  const lineW=(a,o=0)=>{for(const l of L){const x=a[o+l[0]];if(x&&x!=3&&x==a[o+l[1]]&&x==a[o+l[2]])return x}return 0};
+  const init=()=>({B:new Int8Array(81),W:new Int8Array(9),nb:-1,p:1});
+  const clone=s=>({B:s.B.slice(),W:s.W.slice(),nb:s.nb,p:s.p});
+  function legal(s){const out=[],bs=s.nb>=0&&!s.W[s.nb]?[s.nb]:[...Array(9).keys()].filter(k=>!s.W[k]);for(const k of bs)for(let c=0;c<9;c++)if(!s.B[k*9+c])out.push(k*9+c);return out}
+  function apply(s,m){const k=(m/9)|0,c=m%9;s.B[m]=s.p;if(!s.W[k]){const w=lineW(s.B,k*9);if(w)s.W[k]=w;else{let f=true;for(let j=0;j<9;j++)if(!s.B[k*9+j]){f=false;break}if(f)s.W[k]=3}}s.nb=s.W[c]?-1:c;s.p=3-s.p}
+  const result=s=>{const w=lineW(s.W);if(w)return w;return s.W.every(x=>x)?3:0};
+  function mcts(root,iters){const R={s:root,m:-1,n:0,w:0,ch:null,un:legal(root),p:root.p};
+    for(let it=0;it<iters;it++){let node=R,s=clone(root),path=[R];
+      while(node.un.length==0&&node.ch&&node.ch.length){let bv=-1,bn=null;for(const c of node.ch){const u=c.w/c.n+1.4*Math.sqrt(Math.log(node.n)/c.n);if(u>bv){bv=u;bn=c}}node=bn;apply(s,node.m);path.push(node)}
+      if(node.un.length&&!result(s)){const i=rnd(node.un.length),m=node.un.splice(i,1)[0];const mover=s.p;apply(s,m);const c={m,n:0,w:0,ch:null,un:result(s)?[]:legal(s),mover};(node.ch||(node.ch=[])).push(c);node=c;path.push(c)}
+      let r=result(s),g=0;while(!r&&g<90){const M=legal(s);if(!M.length){r=3;break}apply(s,M[rnd(M.length)]);r=result(s);g++}
+      for(const nd of path){nd.n++;if(nd.mover){nd.w+=r==3?.5:r==nd.mover?1:0}}}
+    let best=null,bn=-1;for(const c of R.ch||[])if(c.n>bn){bn=c.n;best=c.m}return best}
+  const nm=p=>p==1?(mode=='ai'?'Sen (X)':'X'):(mode=='ai'?'Telefon (O)':'O');
+  function start(){st=init();over=false;busy=false;lastM=-1;$$('#md button',v).forEach(x=>x.className=x.dataset.m==mode?'on':'');$('#lv',v).textContent='Zorluk: '+['Kolay','Orta','Zor'][lvl];$('#lv',v).style.display=mode=='ai'?'':'none';$('#ms',v).textContent='X başlar, istediği yere oynar';draw()}
+  function draw(){const act=new Set(over?[]:legal(st).map(m=>(m/9)|0));
+    $('#bd',v).innerHTML=[...Array(9)].map((_,k)=>`<div class="sb${act.has(k)&&!(mode=='ai'&&st.p==2)?' act':''}${st.W[k]?' w'+st.W[k]:''}">${[...Array(9)].map((_,c)=>{const i=k*9+c,x=st.B[i];return`<button data-i="${i}" class="${x==1?'x':x==2?'o':''}${i==lastM?' ls':''}" aria-label="Tahta ${k+1}, kare ${c+1}">${x==1?'X':x==2?'O':''}</button>`}).join('')}${st.W[k]&&st.W[k]!=3?`<b>${st.W[k]==1?'X':'O'}</b>`:''}</div>`).join('');
+    $('#cx',v).textContent=st.W.filter(x=>x==1).length;$('#co',v).textContent=st.W.filter(x=>x==2).length;$('#who',v).textContent=over?'':'Sıra: '+nm(st.p)}
+  function play(m){apply(st,m);lastM=m;const r=result(st);if(r){over=true;draw();$('#ms',v).textContent=r==3?'Berabere':`${nm(r)} kazandı!`;if(mode=='ai'&&r==1)store.set('sx:w',store.get('sx:w',0)+1);return}
+    draw();$('#ms',v).textContent=st.nb>=0&&!st.W[st.nb]?`${nm(st.p)}: parlayan tahtaya oyna`:`${nm(st.p)}: istediğin tahtaya oynayabilirsin`;if(mode=='ai'&&st.p==2){busy=true;$('#ms',v).textContent='Telefon düşünüyor…';later(()=>{const m2=mcts(clone(st),[250,1500,4000][lvl]);busy=false;play(m2)},60)}}
+  $('#bd',v).onclick=e=>{const b=e.target.closest('[data-i]');if(!b||over||busy||(mode=='ai'&&st.p==2))return;const i=+b.dataset.i;if(!legal(st).includes(i)){toast(st.B[i]?'Bu kare dolu':'Parlayan tahtaya oynamalısın');return}play(i)};
+  $('#lv',v).onclick=()=>{lvl=(lvl+1)%3;store.set('sx:l',lvl);$('#lv',v).textContent='Zorluk: '+['Kolay','Orta','Zor'][lvl]};
+  $('#md',v).onclick=e=>{const x=e.target.closest('button');if(!x)return;mode=x.dataset.m;store.set('sx:m',mode);start()};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- KURT VE KUZULAR ---------- */
+function kurt(v){
+  let mode=store.get('kk:m','kuzu'),lvl=store.get('kk:l',1),W,Sh,turn,sel,over,busy;
+  v.innerHTML=modeSeg(mode,[['kuzu','Kuzular sende'],['kurt','Kurt sende'],['pp','İki kişi']])+`<div class="panel"><div class="stat"><span id="who"></span><span id="inf"></span></div><div class="kk" id="bd"></div><div class="msg" id="ms"></div>
+  <div class="row"><button id="lv"></button><button id="nw" class="pri">Yeni oyun</button></div></div>
+  <p class="note">Oyun koyu karelerde oynanır. Kurt çapraz olarak bir kare ileri ya da geri gider. Kuzular yalnız çapraz olarak bir kare ileri (yukarı) gider. Kurt kuzuların başladığı alt sıraya ulaşırsa kurt kazanır. Kuzular kurdu kıpırdayamaz hale getirirse kuzular kazanır. Taş alma yoktur. Kurt başlar.</p>`;
+  const WOLF='<svg class="wolf" viewBox="0 0 40 40"><path d="M8 4l7 9h10l7-9 1 15c0 9-6 17-13 17S7 28 7 19z" fill="#4a4f5e" stroke="#1d2130" stroke-width="2"/><path d="M13 22l4 2M27 22l-4 2" stroke="#ffd34d" stroke-width="3" stroke-linecap="round"/><path d="M16 29q4 3 8 0l-4 4z" fill="#1d2130"/></svg>',LAMB='<svg class="lamb" viewBox="0 0 40 40"><g fill="#fff" stroke="#9aa0ad" stroke-width="1.5"><circle cx="13" cy="14" r="7"/><circle cx="27" cy="14" r="7"/><circle cx="10" cy="25" r="7"/><circle cx="30" cy="25" r="7"/><circle cx="20" cy="29" r="7"/><circle cx="20" cy="18" r="9"/></g><ellipse cx="20" cy="21" rx="6" ry="7" fill="#3b3542"/><circle cx="18" cy="20" r="1.2" fill="#fff"/><circle cx="22" cy="20" r="1.2" fill="#fff"/></svg>';
+  const ok=(r,c)=>r>=0&&r<8&&c>=0&&c<8;
+  const wMoves=(w,sh)=>[[-1,-1],[-1,1],[1,-1],[1,1]].map(([dr,dc])=>[w[0]+dr,w[1]+dc]).filter(([r,c])=>ok(r,c)&&!sh.some(s=>s[0]==r&&s[1]==c));
+  const sMoves=(w,sh)=>{const o=[];sh.forEach((s,i)=>{for(const dc of [-1,1]){const r=s[0]-1,c=s[1]+dc;if(ok(r,c)&&!(w[0]==r&&w[1]==c)&&!sh.some(t=>t[0]==r&&t[1]==c))o.push([i,r,c])}});return o};
+  function wDist(w,sh){const seen=new Set([w.join()]),q=[[w,0]];for(let k=0;k<q.length;k++){const [p,d]=q[k];if(p[0]==7)return d;for(const n of wMoves(p,sh)){const key=n.join();if(!seen.has(key)){seen.add(key);q.push([n,d+1])}}}return 99}
+  function evalS(w,sh){const d=wDist(w,sh);if(d==99)return 500-wMoves(w,sh).length*20;return d*12-wMoves(w,sh).length*3-(Math.max(...sh.map(s=>s[0]))-Math.min(...sh.map(s=>s[0])))*4}
+  function nega(w,sh,t,d,al,be){if(w[0]==7)return t=='s'?-1e5-d:1e5+d;if(t=='w'){const M=wMoves(w,sh);if(!M.length)return-1e5-d;if(d<=0)return-evalS(w,sh);let b=-1e9;for(const m of M){const s=-nega(m,sh,'s',d-1,-be,-al);if(s>b)b=s;if(s>al)al=s;if(al>=be)break}return b}
+    const M=sMoves(w,sh);if(!M.length)return-1e5-d;if(d<=0)return evalS(w,sh);let b=-1e9;for(const [i,r,c] of M){const n=sh.map((s,k)=>k==i?[r,c]:s);const s=-nega(w,n,'w',d-1,-be,-al);if(s>b)b=s;if(s>al)al=s;if(al>=be)break}return b}
+  const aiSide=()=>mode=='kuzu'?'w':mode=='kurt'?'s':null;
+  function start(){W=[0,3];Sh=[[7,0],[7,2],[7,4],[7,6]];turn='w';sel=-1;over=false;busy=false;$$('#md button',v).forEach(x=>x.className=x.dataset.m==mode?'on':'');$('#lv',v).textContent='Zorluk: '+['Kolay','Orta','Zor'][lvl];$('#lv',v).style.display=mode=='pp'?'none':'';$('#ms',v).textContent='Kurt başlar';draw();if(aiSide()=='w')aiGo()}
+  function draw(){const mine=!over&&!busy&&turn!=aiSide(),tg=new Set();if(mine){if(turn=='w')wMoves(W,Sh).forEach(([r,c])=>tg.add(r*8+c));else if(sel>=0)sMoves(W,Sh).filter(m=>m[0]==sel).forEach(([,r,c])=>tg.add(r*8+c))}
+    let h='';for(let r=0;r<8;r++)for(let c=0;c<8;c++){const i=r*8+c,dark=(r+c)%2==1,si=Sh.findIndex(s=>s[0]==r&&s[1]==c),isW=W[0]==r&&W[1]==c;
+      h+=`<div data-i="${i}" class="${dark?'dk':'lt'}${tg.has(i)?' tg':''}${si>=0&&si==sel?' sel':''}">${isW?WOLF:''}${si>=0?LAMB:''}</div>`}
+    $('#bd',v).innerHTML=h;const nm=t=>t=='w'?'Kurt':'Kuzular';$('#who',v).textContent=over?'':'Sıra: '+nm(turn)+(turn==aiSide()?' (telefon)':'');$('#inf',v).textContent=`Kurdun alt sıraya uzaklığı: ${wDist(W,Sh)==99?'yol kapalı':wDist(W,Sh)}`}
+  function check(){if(W[0]==7){over=true;draw();$('#ms',v).textContent='Kurt kuzuların arasından geçti. Kurt kazandı!';if(mode=='kurt')store.set('kk:w',store.get('kk:w',0)+1);return true}
+    if(turn=='w'&&!wMoves(W,Sh).length){over=true;draw();$('#ms',v).textContent='Kurt kıstırıldı. Kuzular kazandı!';if(mode=='kuzu')store.set('kk:w',store.get('kk:w',0)+1);return true}
+    if(turn=='s'&&!sMoves(W,Sh).length){over=true;draw();$('#ms',v).textContent='Kuzuların gidecek yeri kalmadı. Kurt kazandı!';if(mode=='kurt')store.set('kk:w',store.get('kk:w',0)+1);return true}return false}
+  function next(){turn=turn=='w'?'s':'w';sel=-1;if(check())return;draw();$('#ms',v).textContent=turn=='w'?'Kurt oynuyor':'Kuzular oynuyor';if(turn==aiSide())aiGo()}
+  function aiGo(){busy=true;draw();later(()=>{busy=false;const D=[2,4,7][lvl];if(turn=='w'){const M=shuffle(wMoves(W,Sh));let b=M[0],bv=-1e9;for(const m of M){const s=-nega(m,Sh,'s',D-1,-1e9,1e9)+(lvl==0?Math.random()*30:0);if(s>bv){bv=s;b=m}}W=b}
+      else{const M=shuffle(sMoves(W,Sh));let b=M[0],bv=-1e9;for(const [i,r,c] of M){const n=Sh.map((s,k)=>k==i?[r,c]:s);const s=-nega(W,n,'w',D-1,-1e9,1e9)+(lvl==0?Math.random()*30:0);if(s>bv){bv=s;b=[i,r,c]}}Sh=Sh.map((s,k)=>k==b[0]?[b[1],b[2]]:s)}next()},450)}
+  $('#bd',v).onclick=e=>{const d=e.target.closest('[data-i]');if(!d||over||busy||turn==aiSide())return;const i=+d.dataset.i,r=i>>3,c=i&7;
+    if(turn=='w'){if(wMoves(W,Sh).some(m=>m[0]==r&&m[1]==c)){W=[r,c];next()}else toast('Kurt çapraz olarak bir kare gider');return}
+    const si=Sh.findIndex(s=>s[0]==r&&s[1]==c);if(si>=0){sel=sel==si?-1:si;draw();return}if(sel>=0&&sMoves(W,Sh).some(m=>m[0]==sel&&m[1]==r&&m[2]==c)){Sh=Sh.map((s,k)=>k==sel?[r,c]:s);next()}else toast(sel<0?'Önce bir kuzu seç':'Kuzu yalnız çapraz ileri gider')};
+  $('#lv',v).onclick=()=>{lvl=(lvl+1)%3;store.set('kk:l',lvl);$('#lv',v).textContent='Zorluk: '+['Kolay','Orta','Zor'][lvl]};
+  $('#md',v).onclick=e=>{const x=e.target.closest('button');if(!x)return;mode=x.dataset.m;store.set('kk:m',mode);start()};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- RENK SAVAŞI ---------- */
+function renksavas(v){
+  const C=['#e8432a','#f2b705','#16a085','#2350c4','#7d3cc8','#8b5a2b'],CN=['Kırmızı','Sarı','Yeşil','Mavi','Mor','Kahve'],CW=8,RH=7;
+  let mode=store.get('rs:m','ai'),lvl=store.get('rs:l',1),g,own,turn,over,busy;
+  v.innerHTML=modeSeg(mode,[['ai','Telefona karşı'],['pp','İki kişi']])+`<div class="panel"><div class="stat"><span><span id="n1">Sen</span> <b id="s1"></b></span><span id="who"></span><span><span id="n2">Telefon</span> <b id="s2"></b></span></div><div class="rsb" id="bd"></div><div class="rsc" id="cl"></div><div class="msg" id="ms"></div>
+  <div class="row"><button id="lv"></button><button id="nw" class="pri">Yeni oyun</button></div></div>
+  <p class="note">Sen sol alt köşeden, rakibin sağ üst köşeden başlar. Sıran gelince aşağıdaki renklerden birini seç: bütün bölgen o renge boyanır ve bitişik aynı renkli kareleri kendine katar. Kendi rengini ve rakibin rengini seçemezsin. Tablonun yarısından fazlasını alan kazanır.</p>`;
+  const NB=i=>{const r=(i/CW)|0,c=i%CW,o=[];if(r)o.push(i-CW);if(r<RH-1)o.push(i+CW);if(c)o.push(i-1);if(c<CW-1)o.push(i+1);return o};
+  const S1=(RH-1)*CW,S2=CW-1;
+  function grow(gg,oo,p,col){for(let i=0;i<gg.length;i++)if(oo[i]==p)gg[i]=col;let ch=true;while(ch){ch=false;for(let i=0;i<gg.length;i++)if(oo[i]==p)for(const j of NB(i))if(!oo[j]&&gg[j]==col){oo[j]=p;ch=true}}}
+  function start(){for(;;){g=[];for(let i=0;i<CW*RH;i++){let c;do c=rnd(6);while((i%CW&&g[i-1]==c)||(i>=CW&&g[i-CW]==c));g.push(c)}if(g[S1]!=g[S2])break}own=Array(CW*RH).fill(0);own[S1]=1;own[S2]=2;turn=1;over=false;busy=false;
+    $$('#md button',v).forEach(x=>x.className=x.dataset.m==mode?'on':'');$('#n1',v).textContent=mode=='ai'?'Sen':'1. oyuncu';$('#n2',v).textContent=mode=='ai'?'Telefon':'2. oyuncu';$('#lv',v).textContent='Zorluk: '+['Kolay','Orta','Zor'][lvl];$('#lv',v).style.display=mode=='ai'?'':'none';$('#ms',v).textContent='Bir renk seç';draw()}
+  const cnt=p=>own.filter(x=>x==p).length;
+  function draw(){$('#bd',v).innerHTML=g.map((c,i)=>`<div style="background:${C[c]}" class="${own[i]?'o'+own[i]:''}"></div>`).join('');$('#s1',v).textContent=cnt(1);$('#s2',v).textContent=cnt(2);
+    const ban=[g[S1],g[S2]],mine=!over&&!busy&&!(mode=='ai'&&turn==2);$('#cl',v).innerHTML=C.map((c,k)=>`<button data-k="${k}" style="background:${c}" ${!mine||ban.includes(k)?'disabled':''} aria-label="${CN[k]}">${ban[0]==k?'1':ban[1]==k?'2':''}</button>`).join('');
+    $('#who',v).textContent=over?'':'Sıra: '+(turn==1?(mode=='ai'?'Sen':'1. oyuncu'):(mode=='ai'?'Telefon':'2. oyuncu'))}
+  function gain(gg,oo,p,k){const g2=gg.slice(),o2=oo.slice(),b=o2.filter(x=>x==p).length;grow(g2,o2,p,k);return[o2.filter(x=>x==p).length-b,g2,o2]}
+  function choose(k){const p=turn;grow(g,own,p,k);if(cnt(1)+cnt(2)==CW*RH||cnt(1)>CW*RH/2||cnt(2)>CW*RH/2){over=true;draw();const a=cnt(1),b=cnt(2);$('#ms',v).textContent=a>b?(mode=='ai'?`Kazandın! ${a} - ${b}`:`1. oyuncu kazandı ${a} - ${b}`):a<b?(mode=='ai'?`Telefon kazandı ${b} - ${a}`:`2. oyuncu kazandı ${b} - ${a}`):'Berabere';if(mode=='ai'&&a>b)store.set('rs:w',store.get('rs:w',0)+1);return}
+    turn=3-turn;draw();$('#ms',v).textContent=mode=='ai'&&turn==2?'Telefon seçiyor…':'Bir renk seç';if(mode=='ai'&&turn==2){busy=true;draw();later(ai,600)}}
+  function ai(){busy=false;const ban=[g[S1],g[S2]],opts=[...Array(6).keys()].filter(k=>!ban.includes(k));let best=opts[0],bv=-1e9;
+    for(const k of opts){const [gn,g2,o2]=gain(g,own,2,k);let s=gn;if(lvl==2){const b2=[g2[S1],g2[S2]];let mx=0;for(const k2 of [...Array(6).keys()].filter(x=>!b2.includes(x)))mx=Math.max(mx,gain(g2,o2,1,k2)[0]);s=gn-mx*.8}if(lvl==0)s+=Math.random()*3;else s+=Math.random()*.2;if(s>bv){bv=s;best=k}}
+    $('#ms',v).textContent=`Telefon ${CN[best].toLocaleLowerCase('tr')} seçti`;choose(best)}
+  $('#cl',v).onclick=e=>{const b=e.target.closest('[data-k]');if(!b||b.disabled||over||busy)return;choose(+b.dataset.k)};
+  $('#lv',v).onclick=()=>{lvl=(lvl+1)%3;store.set('rs:l',lvl);$('#lv',v).textContent='Zorluk: '+['Kolay','Orta','Zor'][lvl]};
+  $('#md',v).onclick=e=>{const x=e.target.closest('button');if(!x)return;mode=x.dataset.m;store.set('rs:m',mode);start()};
+  $('#nw',v).onclick=start;start();
+}
+
+/* ---------- NASIL OYNANIR ---------- */
+const TUT={
+ fetih:[['Amaç','Haritada bölge kazanmak için soruları doğru cevapla. Kırmızı sensin, mavi rakibin. Rakibin başkentini alırsan ya da 12 tur sonunda daha çok bölgen olursa kazanırsın.'],
+  ['Saldırı','Sıra sendeyken beyaz kesik çizgiyle yanıp sönen bölgeler saldırabileceğin yerlerdir: hepsi senin bölgelerinden birine komşudur. Birine dokun.'],
+  ['Soru','Ekrana 4 şıklı bir soru gelir ve 15 saniyen olur. Sağ üstteki halka süreyi gösterir.\n- Doğru cevap: bölge senin olur, üstüne bayrağın dikilir.\n- Yanlış cevap ya da süre dolması: bölge alınamaz, sıra rakibe geçer.'],
+  ['Başkent','Kale resmi olan bölge başkenttir. Başkenti almak için üst üste iki soruyu bilmen gerekir; kalenin altındaki iki nokta kaç doğru bildiğini gösterir. Arada yanlış yaparsan sayaç sıfırlanır.'],
+  ['Modlar','Telefona karşı oynarken Zorluk düğmesi telefonun ne sıklıkla doğru cevap vereceğini belirler. İki kişi modunda telefonu sırayla elden ele verin. Yeni harita her seferinde farklı bir ada çizer.']],
+ kale:[['Amaç','Soldaki mavi kale senin, sağdaki kırmızı kale düşmanın. Birlik gönderip düşman kalesinin canını sıfıra indir, kendi kaleni de koru. Canlar ekranın üstündeki çubuklarda görünür.'],
+  ['Altın ve birlik','Üstteki sayı altınındır. Altın zamanla kendiliğinden artar, düşman öldürdükçe de gelir. Aşağıdaki birlik kartlarından birine dokununca o birlik kalenden çıkar ve düşmana yürür.\n- İlk birlik ucuz ve yakından vurur.\n- İkincisi uzaktan atış yapar, arkada kalmalı.\n- Üçüncüsü pahalı ama çok güçlüdür.'],
+  ['Kule','Kalenin üstündeki kule, kaleye yaklaşan düşmanlara kendiliğinden ateş eder. Düşmanı kalenin dibine kadar çekmek bazen işine yarar.'],
+  ['Çağ atlamak','Düşman öldürdükçe deneyim kazanırsın, mor çubuk dolar. Dolunca Çağ Atla düğmesi parlar: İlk Çağ, Orta Çağ, Barut Çağı ve Gelecek Çağı sırayla gelir. Her çağda kalen güçlenir ve yeni, daha güçlü birlikler açılır.'],
+  ['Özel güç','Turuncu düğme çağına göre değişen özel güçtür: göktaşı yağmuru, ok yağmuru, top bombardımanı ya da yörünge lazeri. Sahadaki bütün düşmanlara hasar verir. Kullandıktan sonra 45 saniye dolmasını beklemen gerekir. Düşman kalabalıklaşınca kullan.']],
+ hedef:[['Amaç','Ekrandaki 6 sayıyı toplama, çıkarma, çarpma ve bölme ile birleştirerek en üstteki hedef sayıya ulaş. Tam tutturamazsan en yakın sonucu yap. 2 dakikan var.'],
+  ['İşlem yapmak','Önce bir sayıya, sonra bir işleme (+ − × ÷), sonra başka bir sayıya dokun. İki sayı kaybolur, yerine sonuç gelir. Örnek: 25 × 4 dersen 25 ile 4 gider, 100 gelir.'],
+  ['Kurallar','- Her sayı bir kez kullanılır.\n- Bölme tam bölünmeli (7 ÷ 2 olmaz).\n- Çıkarmanın sonucu sıfırdan büyük olmalı.\n- Bütün sayıları kullanmak zorunda değilsin.'],
+  ['Puan','Hedefi tam bulursan 10, 5 farkla 7, 10 farkla 5 puan alırsın. Geri al son işlemi siler, Baştan sayıları sıfırlar. Bitir’e basınca bir çözüm yolu da gösterilir.']],
+ islem:[['Amaç','60 saniyede olabildiğince çok işlemi doğru çöz. En iyi sonucun saklanır.'],
+  ['Nasıl','Başla’ya bas. Ortada bir işlem çıkar, sonucu alttaki rakam tuşlarıyla yaz. Doğru sayıyı yazdığın anda kendiliğinden sıradaki soruya geçer, onaylamana gerek yok.'],
+  ['İpuçları','Takıldığın soruyu Geç ile atlayabilirsin. Doğru sayın arttıkça sayılar büyür ve sorular zorlaşır.']],
+ dogru:[['Amaç','Başla’ya bas. Ekrana bir işlem ve sonucu gelir. Sonucun doğru mu yanlış mı olduğuna olabildiğince hızlı karar ver.'],
+  ['Nasıl','Doğru ya da Yanlış düğmesine bas. Doğru cevap puan getirir, yanlış cevap süreden 3 saniye götürür. Süre 30 saniye.']],
+ g2048:[['Amaç','Aynı sayıları birleştirerek 2048 karesini yap.'],
+  ['Kaydırmak','Parmağınla tahtayı sağa, sola, yukarı ya da aşağı kaydır. Bütün kareler o yöne kayar. Aynı sayıdaki iki kare çarpışınca birleşir: 2+2=4, 4+4=8 gibi.'],
+  ['Her hamlede','Her kaydırmadan sonra boş bir yere yeni bir 2 ya da 4 gelir. Tahta dolar ve hiçbir yöne kaydıramazsan oyun biter.'],
+  ['İpucu','En büyük sayıyı bir köşede tut ve mümkünse hep aynı iki yöne kaydır. Geri al son hamleni bir kez geri alır.']],
+ sudoku:[['Amaç','9×9 tabloyu rakamlarla doldur.'],
+  ['Kural','Her satırda, her sütunda ve kalın çizgili her 3×3 kutuda 1’den 9’a kadar her rakam yalnız bir kez bulunur.'],
+  ['Nasıl','Boş bir kareye dokun, sonra alttaki rakamlardan birine dokun. Yanlış rakam kırmızı görünür. Kolay, orta ve zor seviyeler var.']],
+ bulmaca:[['Amaç','Telefon rakamları birbirinden farklı, 4 basamaklı bir sayı tuttu. En az denemede bul.'],
+  ['Tahmin','Bir sayı yaz ve onayla. Her tahminin yanında ipucu çıkar:\n- + sayısı: kaç rakam hem sayıda var hem doğru yerde.\n- − sayısı: kaç rakam sayıda var ama yanlış yerde.'],
+  ['Örnek','Gizli sayı 4721, tahminin 1724 ise: 7 ve 2 doğru yerde (+2), 1 ve 4 var ama yeri yanlış (−2). Gizli sayı 0 ile başlamaz.']],
+ sayiavi:[['Amaç','Karışık dizilmiş sayıları 1’den başlayarak sırayla olabildiğince hızlı bul.'],
+  ['Nasıl','Önce 1’e, sonra 2’ye, sonra 3’e dokun ve böyle devam et. Süre ilk dokunuşunda başlar, son sayıda durur. En hızlı süren saklanır.']],
+ tahmin:[['Amaç','Telefon 1 ile 100 arasında bir sayı tuttu. En az denemede bul.'],
+  ['Nasıl','Bir sayı yaz ve onayla. Ok işareti yönü gösterir: ↑ tuttuğu sayı daha büyük, ↓ daha küçük demek. Her seferinde aralığı ortadan bölersen en çok 7 denemede bulursun.']],
+ kelime:[['Amaç','Gizli Türkçe kelimeyi 6 denemede bul. Üstten 4, 5 ya da 6 harfli kelime seçebilirsin.'],
+  ['Tahmin','Alttaki klavyeyle anlamlı bir kelime yaz ve Gir’e bas. Sözlükte olmayan kelime kabul edilmez.'],
+  ['Renkler','Her tahminden sonra harflerin rengi değişir:\n- Yeşil: harf kelimede var ve doğru yerde.\n- Sarı: harf kelimede var ama başka yerde.\n- Gri: harf kelimede yok.'],
+  ['İpucu','Klavyedeki harfler de renklenir, böylece hangi harfleri denediğini görürsün. Bir kelime listedeki bütün kelimeler bitmeden tekrar gelmez.']],
+ asmaca:[['Amaç','Gizli kelimeyi, adam tamamen asılmadan harf harf bul. Üstte kelimenin kategorisi yazar.'],
+  ['Nasıl','Klavyeden bir harfe dokun. Harf kelimede varsa yerine yazılır. Yoksa adamın bir parçası çizilir.'],
+  ['Kaybetmek','6 yanlışta adam tamamlanır ve kelime gösterilir. Üst üste kaç kelime bildiğin seri olarak sayılır.']],
+ kelimeavi:[['Amaç','Altta listelenen kelimeleri harf tablosunun içinde bul.'],
+  ['Nasıl','Kelimenin ilk harfine dokun ve parmağını kaldırmadan son harfine kadar düz bir çizgide kaydır. Kolay seviyede kelimeler soldan sağa ya da yukarıdan aşağı, ortada çaprazlar da, zorda ise ters yönler de vardır.'],
+  ['Bitirmek','Bulduğun kelime renklenir ve listede üstü çizilir. Hepsini bulunca tur biter.']],
+ karisik:[['Amaç','Karışık verilen harflerin hepsini kullanarak anlamlı bir kelime kur.'],
+  ['Nasıl','Harflere sırayla dokun, kelime üstte oluşur. Yanlış giderse Temizle ile baştan yaz. İpucu bir harfi gösterir, Geç sıradaki kelimeye atlar. Aynı harflerden başka geçerli bir kelime bulursan o da kabul edilir.']],
+ zincir:[['Amaç','Telefonla sırayla kelime söyleyin. Kelime üretemeyen kaybeder.'],
+  ['Kural','- Yeni kelime, önceki kelimenin son harfiyle başlamalı.\n- En az 3 harfli olmalı ve daha önce kullanılmamış olmalı.\n- Son harf Ğ ise ondan önceki harfle başlarsın.'],
+  ['Süre','Her tur 20 saniye. Süre dolarsa oyun biter. Geçersiz bir kelime yazarsan uyarı çıkar ve süre içinde başka bir kelime deneyebilirsin.']],
+ izgara:[['Amaç','Harf ızgarasında olabildiğince çok kelime bul.'],
+  ['Nasıl','Yan yana, alt alta ya da çapraz komşu harfleri parmağınla sürükleyerek birleştir. En az 3 harfli olmalı. Bir harf aynı kelimede iki kez kullanılmaz.'],
+  ['Puan','Uzun kelimeler daha çok puan getirir. Aynı kelimeyi iki kez sayamazsın.']],
+ baskent:[['Amaç','Her turda 10 soru var. Doğru başkenti ya da doğru ülkeyi seç.'],
+  ['Modlar','Üstten Başkenti ne? seçersen ülke verilir, başkentini bulursun. Hangi ülkenin? seçersen başkent verilir, ülkesini bulursun. 4 şıktan birine dokun.']],
+ kablo:[['Amaç','Ortadaki pilden çıkan elektriği bütün lambalara ulaştır.'],
+  ['Döndürmek','Bir kareye her dokunuşta kablo parçası saat yönünde çeyrek tur döner. Üstten tablonun boyunu 4×4’ten 7×7’ye kadar seçebilirsin.'],
+  ['Kontrol','Elektrik ulaşan kablolar sarı yanar, lambalar ışık saçar. Bütün lambalar yanınca bölüm biter.']],
+ susirala:[['Amaç','Renkli suları tüplere öyle dağıt ki her tüpte tek renk kalsın.'],
+  ['Nasıl','Bir tüpe dokun, sonra dökmek istediğin tüpe dokun. En üstteki renk taşınır.'],
+  ['Kural','Su yalnız boş bir tüpe ya da aynı rengin üstüne dökülebilir ve tüpte yer olmalı. Sıkışırsan Geri al ya da Baştan kullan.']],
+ mayin:[['Amaç','Mayına basmadan mayınsız bütün kareleri aç.'],
+  ['Sayılar','Açılan karedeki sayı, çevresindeki 8 karede kaç mayın olduğunu gösterir. Boş kare açılırsa çevresi de kendiliğinden açılır.'],
+  ['Bayrak','Mayın olduğundan emin olduğun kareye basılı tut ya da modu Bayrak yap ve dokun. Çevresinde yeterli bayrak olan bir sayıya dokunursan kalan komşuları birden açılır.']],
+ resim:[['Amaç','Satır ve sütun ipuçlarına bakarak doğru kareleri boya, gizli resim ortaya çıksın.'],
+  ['İpuçları','Satırın başındaki sayılar o satırda yan yana boyanacak kare gruplarını sırasıyla gösterir. "3 1" demek: önce 3 kare yan yana, en az bir boşluk, sonra 1 kare.'],
+  ['Araçlar','Bir kareye dokunup boya. Boş olduğundan emin olduğun kareye çarpı koy. Parmağını sürükleyerek birden çok kareyi aynı anda boyayabilirsin.']],
+ tektas:[['Amaç','Tahtada tek taş kalana kadar taşları birbirinin üstünden atlat.'],
+  ['Hamle','Bir taşa dokun, sonra iki kare ötedeki boş deliğe dokun. Arada bir taş olmalı. Üstünden atlanan taş tahtadan çıkar. Çapraz atlama yoktur.'],
+  ['Puan','Tek taş kalırsa kazanırsın. Son taş tam ortada kalırsa tam puan alırsın.']],
+ kayan:[['Amaç','Karışık sayıları 1’den başlayarak sıraya diz, boşluk en sonda kalsın.'],
+  ['Nasıl','Boşlukla aynı satırda ya da sütunda olan bir kareye dokun. Arada kalan kareler boşluğa doğru kayar.']],
+ hanoi:[['Amaç','Bütün diskleri soldaki çubuktan sağdaki çubuğa taşı.'],
+  ['Kurallar','- Bir seferde yalnız en üstteki diski taşıyabilirsin.\n- Büyük disk küçük diskin üstüne konamaz.'],
+  ['Nasıl','Diskin olduğu çubuğa dokun, sonra hedef çubuğa dokun. Ortadaki çubuğu yardımcı olarak kullan. En az hamle sayısı ekranda görünür.']],
+ pasyans:[['Amaç','52 kartın hepsini türlerine göre (♠ ♥ ♦ ♣) A’dan K’ya kadar sağ üstteki dört yığına diz.'],
+  ['Alt sütunlar','Aşağıdaki 7 sütunda kartları azalan sırayla ve renk değiştirerek dizersin: siyah 8’in üstüne kırmızı 7 gibi. Boş sütuna yalnız K konabilir. Kapalı kart, üstü açılınca kendiliğinden döner.'],
+  ['Deste','Sol üstteki desteye dokununca yeni kart açılır. Deste bitince yeniden başa döner.'],
+  ['Kolaylık','Bir karta dokununca gidebileceği en iyi yere kendiliğinden gider. Geri al son hamleyi geri alır. Bütün kartlar açıldığında Otomatik bitir oyunu tamamlar.']],
+ buyuk:[['Amaç','Sıradaki kartın açık karttan büyük mü küçük mü olacağını tahmin ederek uzun bir seri yap.'],
+  ['Değerler','A en küçük, K en büyüktür: A, 2, 3 … 10, J, Q, K. Aynı değer gelirse seri bozulmaz. Yanlış tahminde seri sıfırlanır.']],
+ yilan:[['Amaç','Yılanı yönlendir, yemleri ye ve uza. Duvara ya da kendine çarpma.'],
+  ['Yönlendirmek','Ekranda parmağınla kaydırarak ya da ok düğmeleriyle yön ver. Yılan geri dönemez.'],
+  ['Zorluk','Her yem bir puan getirir. Yem yedikçe yılan uzar ve hızlanır.']],
+ tugla:[['Amaç','Topla bütün tuğlaları kır.'],
+  ['Nasıl','Ekrana dokunarak başlat. Alttaki raketi parmağınla sağa sola kaydır ve topu geri sektir. Top raketin neresine çarparsa o yöne gider. Topu aşağı kaçırırsan can gider.']],
+ pinpon:[['Amaç','Telefona karşı masa tenisi. 7 sayıya ilk ulaşan kazanır.'],
+  ['Nasıl','Alttaki raket senin. Ekrana dokunarak başlat ve parmağınla raketi sağa sola kaydır. Topu kaçıran rakibe sayı verir. Zorluk düğmesi telefonun hızını değiştirir.']],
+ kule:[['Amaç','Blokları üst üste dizerek en yüksek kuleyi yap.'],
+  ['Nasıl','Blok sağa sola gidip gelir. Alttaki bloğun tam üstüne geldiği anda dokun.'],
+  ['Kesilmek','Taşan kısım kesilir ve blok küçülür. Tam üstüne denk getirirsen blok küçülmez. Blok tamamen boşa düşerse oyun biter.']],
+ balon:[['Amaç','Balonlar yukarıdan kaçmadan dokunarak patlat.'],
+  ['Dikkat','Yukarı kaçan her balon bir can götürür. Gri balonlar diken taşır: onlara dokunma, can kaybettirir. Zaman geçtikçe balonlar hızlanır.']],
+ atla:[['Amaç','Engellere çarpmadan olabildiğince uzağa koş.'],
+  ['Zıplamak','Ekrana dokununca zıplarsın. Havadayken bir kez daha dokunursan ikinci kez zıplarsın; yüksek engeller için kullan. Koşu zamanla hızlanır.']],
+ tepki:[['Amaç','Tepki hızını ölç.'],
+  ['Nasıl','Ekran kırmızıyken bekle. Yeşile döndüğü anda dokun. Erken dokunursan uyarı çıkar ve o tur yeniden başlar. 5 turun ortalaması milisaniye olarak gösterilir; küçük sayı daha iyidir.']],
+ renk:[['Amaç','Yazının anlamına değil, yazıldığı renge bak.'],
+  ['Nasıl','Ekranda örneğin mavi renkle "KIRMIZI" yazabilir. Doğru cevap Mavi’dir. Alttaki düğmelerden yazının rengini seç. 30 saniye, yanlış cevap bir puan götürür.']],
+ sira:[['Amaç','Yanan renklerin sırasını ezberle ve aynen tekrarla.'],
+  ['Nasıl','Başla’ya bas. Renkler sırayla yanar ve ses çıkarır. Sıra sana gelince aynı sırayla renklere dokun. Her turda sıraya bir renk eklenir. Bir yanlışta oyun biter.']],
+ hafiza:[['Amaç','Kapalı kartların eşlerini bul.'],
+  ['Nasıl','Bir karta dokun, sonra bir başkasına. İkisi aynıysa açık kalır. Farklıysa kısa süre sonra kapanır; yerlerini aklında tut. Bütün eşleri en az denemede bulmaya çalış.']],
+ kafes:[['Amaç','Tabloyu sayılarla doldur. Her satırda ve sütunda 1’den tablonun boyutuna kadar her sayı bir kez bulunur.'],
+  ['Kafesler','Kalın çizgiyle çevrili her bölge bir kafestir. Köşesindeki işaret ve sayı, o kafesteki sayılarla yapılacak işlemi ve sonucunu söyler. Örnek: "6+" iki kareli bir kafeste 2 ve 4 ya da 1 ve 5 olabilir.'],
+  ['Çıkarma ve bölme','Çıkarma ve bölme kafesleri iki karelidir: büyük sayıdan küçük sayı çıkarılır ya da bölünür. Bir kareye dokun, sonra sayı seç.']],
+ futoshiki:[['Amaç','Her satıra ve sütuna sayıları birer kez yerleştir.'],
+  ['İşaretler','Kareler arasındaki < ve > işaretleri hangi karedeki sayının daha büyük olduğunu gösterir. Ağız açık tarafa bakan sayı büyüktür. Bir kareye dokun, sonra sayı seç.']],
+ golge:[['Amaç','Bazı kareleri karartarak hiçbir satırda ve sütunda açık kalan sayıların tekrar etmemesini sağla.'],
+  ['Kurallar','- Karartılan iki kare yan yana ya da alt alta gelemez.\n- Açık kalan karelerin hepsi birbirine bağlı kalmalı.'],
+  ['Nasıl','Bir kareye dokununca kararır, bir daha dokununca yeniden açılır.']],
+ sihirli:[['Amaç','Verilen sayıları kareye öyle yerleştir ki her satırın, her sütunun ve iki köşegenin toplamı aynı olsun.'],
+  ['Nasıl','Bir kareye dokun, sonra alttaki sayılardan birine dokun. Sil seçili kareyi boşaltır. Kenardaki küçük sayılar o satırın ya da sütunun şu anki toplamıdır; hepsi hedefle aynı olunca bitirirsin.']],
+ labirent:[['Amaç','Topu labirentin çıkışına ulaştır.'],
+  ['Nasıl','Ekranda kaydırarak, klavye oklarıyla ya da alttaki yön düğmeleriyle ilerle. Her bölümde labirent büyür.']],
+ kutuit:[['Amaç','Bütün kutuları işaretli yerlere it.'],
+  ['Hareket','Yön düğmeleriyle ya da kaydırarak karakteri yürüt. Önüne gelen kutuyu o yöne itersin. Kutu çekilemez ve aynı anda iki kutu itilemez.'],
+  ['İpucu','Kutuyu köşeye sıkıştırırsan bir daha çıkaramazsın. Ortadaki düğme son adımı geri alır.']],
+ renkdoldur:[['Amaç','Sınırlı hamlede bütün tabloyu tek renk yap.'],
+  ['Nasıl','Alttaki renklerden birine dokun. Sol üst köşedeki bölgen o renge boyanır ve bitişiğindeki aynı renkli kareleri kendine katar. Bölge büyüdükçe daha çok kareye dokunur.']],
+ merdiven:[['Amaç','Baştaki kelimeden sondaki kelimeye harf harf ulaş.'],
+  ['Kural','Her adımda yalnız bir harfi değiştirip anlamlı yeni bir kelime yazarsın. Örnek: KAR → KAŞ → BAŞ.']],
+ sifre:[['Amaç','Şifrelenmiş atasözünü çöz.'],
+  ['Nasıl','Atasözündeki her harf alfabede aynı sayıda kaydırıldı. ◀ Geri ve İleri ▶ düğmeleriyle kaydırma sayısını değiştir. Takılırsan İpucu’na bas. Doğru kaydırmayı bulunca yazı anlamlı olur ve yeşile döner.']],
+ hizliyaz:[['Amaç','60 saniyede olabildiğince çok kelimeyi doğru yaz.'],
+  ['Nasıl','Ekranda çıkan kelimeyi klavyeyle yaz. Doğru yazdığın anda sıradaki kelime gelir.']],
+ yagmur:[['Amaç','Yukarıdan düşen kelimeleri yere değmeden yazarak yok et.'],
+  ['Nasıl','Klavyeyle ekrandaki kelimelerden birini yaz. Yazdığın kelime ekrandakiyle aynı olunca kaybolur. Yere değen her kelime bir can götürür.']],
+ onyap:[['Amaç','60 saniyede toplamı 10 olan sayı çiftlerini bul.'],
+  ['Nasıl','Toplamı 10 olan iki sayıya sırayla dokun: 3 ve 7, 4 ve 6 gibi. İkisi kaybolur ve yerlerine yenileri gelir.']],
+ kostebek:[['Amaç','30 saniyede olabildiğince çok köstebek vur.'],
+  ['Nasıl','Delikten çıkan köstebeğe hemen dokun. Kasklı köstebek iki dokunuş ister. Kırmızı bombaya dokunursan 3 puan kaybedersin.']],
+ kacis:[['Amaç','Uzay gemisiyle düşen taşlardan kaç.'],
+  ['Nasıl','Gemiyi parmağınla sağa sola kaydır. Taşa çarparsan oyun biter. Yıldız toplarsan 10 puan alırsın.']],
+ avci:[['Amaç','Düşen göktaşlarını vur.'],
+  ['Nasıl','Gemi kendiliğinden ateş eder; sen parmağınla sağa sola kaydırarak nişan alırsın. Büyük taşlar birkaç atış ister. Aşağı ulaşan her taş bir can götürür.']],
+ basket:[['Amaç','45 saniyede olabildiğince çok sayı at.'],
+  ['Atış','Topu parmağınla potaya doğru yukarı fırlat. Parmağını ne kadar hızlı ve hangi yöne kaydırırsan top o kadar güçlü ve o yöne gider. 5 sayıdan sonra pota hareket etmeye başlar.']],
+ penalti:[['Amaç','10 penaltıda olabildiğince çok gol at.'],
+  ['Nasıl','Nişan işareti kalenin içinde gidip gelir. Dokunduğun anda o noktaya şut çekersin. Kaleci de bir yere atlar; köşeleri seç.']],
+ yorunge:[['Amaç','Merkez etrafında dönen topla engellerden kaç, sarı noktaları topla.'],
+  ['Nasıl','Ekrana her dokunuşta top iç yörüngeden dış yörüngeye ya da tersine geçer. Kırmızı engellere çarpma.']],
+ renkkapi:[['Amaç','Yaklaşan renkli şeritlerden geç.'],
+  ['Nasıl','Topun rengi, yaklaşan şeridin rengiyle aynı olmalı. Ekrana dokundukça topun rengi sırayla değişir. Şeritler gittikçe hızlanır.']],
+ ziplayan:[['Amaç','Platformlarda zıplayarak olabildiğince yükseğe çık.'],
+  ['Nasıl','Top platformlara çarpınca kendiliğinden zıplar. Ekranın sağına ya da soluna basılı tutarak yön verirsin. Aşağı düşersen oyun biter.']],
+ serit:[['Amaç','Yolda arabalara çarpmadan ilerle.'],
+  ['Nasıl','Ekranın sağına dokununca sağ şeride, soluna dokununca sol şeride geçersin. Altınları toplamak ek puan getirir.']],
+ sektirme:[['Amaç','Topu yere düşürmeden havada tut.'],
+  ['Nasıl','Topa dokunarak havaya sektir. Topun neresine dokunduğuna göre yön değiştirir: soluna dokunursan sağa gider.']],
+ hedefatis:[['Amaç','30 saniyede çıkan hedefleri vur.'],
+  ['Nasıl','Hedeflere dokun. Küçük hedefler daha çok puan getirir. Boşa dokunmak bir puan götürür.']],
+ zamanlama:[['Amaç','İbreyi yeşil alanın içindeyken durdur.'],
+  ['Nasıl','İbre çubukta gidip gelir. Yeşil alanın içindeyken dokun. Her isabette alan küçülür ve ibre hızlanır. Bir kez kaçırırsan oyun biter.']],
+ hizlidokun:[['Amaç','10 saniyede ekrana olabildiğince çok dokun.'],
+  ['Nasıl','İlk dokunuşta süre başlar. Durmadan dokun; süre bitince saniyede kaç dokunuş yaptığın gösterilir.']],
+ mangala:[['Amaç','Geleneksel Türk zekâ oyunu. Oyun sonunda hazinende rakibinden çok taş toplamaya çalış.'],
+  ['Tahta','Alttaki 6 kuyu ve sağdaki büyük hazine senin, üstteki 6 kuyu ve soldaki hazine rakibin. Her kuyuda başta 4 taş var.'],
+  ['Taş dağıtmak','Kendi kuyularından birine dokun. O kuyunun bütün taşlarını alırsın: ilk taşı aynı kuyuya bırakır, kalanları saat yönünün tersine birer birer dağıtırsın. Kuyuda tek taş varsa yandaki kuyuya geçer.'],
+  ['Kurallar','- Son taş hazinene düşerse bir daha oynarsın.\n- Son taş rakibin kuyusundaki taş sayısını çift yaparsa o kuyunun bütün taşları senin olur.\n- Son taş kendi boş kuyuna düşerse o taşı ve karşıdaki kuyunun taşlarını alırsın.'],
+  ['Bitiş','Kuyularındaki taşları ilk bitiren, rakibin kuyularında kalan taşları da kendi hazinesine alır. Hazinesinde çok taş olan kazanır.']],
+ dama:[['Amaç','Türk daması: rakibin bütün taşlarını al ya da hareket edemez hale getir.'],
+  ['Hareket','Taşlar ileri ya da sağa sola birer kare gider. Geri ve çapraz gitmez. Taşına dokun, sonra gideceği kareye dokun.'],
+  ['Taş almak','Komşu rakip taşının üstünden atlayıp arkasındaki boş kareye geçerek onu alırsın. Almak zorunludur ve en çok taş alan hamle seçilmelidir. Bir hamlede arka arkaya birkaç taş alınabilir.'],
+  ['Dama','Rakibin son sırasına ulaşan taş dama olur. Dama düz çizgide istediği kadar gider ve geriye de taş alabilir.']],
+ reversi:[['Amaç','Oyun sonunda tahtada çoğunlukla senin rengin olsun.'],
+  ['Hamle','Taşını öyle bir yere koy ki rakibin taşları senin iki taşının arasında kalsın; yatay, dikey ya da çapraz olabilir. Aradaki rakip taşlar senin rengine döner. Noktalı kareler oynayabileceğin yerleri gösterir.'],
+  ['Pas','Oynayacak yerin yoksa sıra rakibe geçer. İkisinin de hamlesi kalmayınca taşlar sayılır. Köşeleri almak genellikle çok değerlidir.']],
+ besli:[['Amaç','Beş taşını yan yana getiren ilk oyuncu ol.'],
+  ['Nasıl','Sırayla boş karelere taş koyun. Yatay, dikey ya da çapraz beş taş yan yana gelince oyun biter. Rakibin dörtlü yapmasına izin verme; iki ucu açık üçlüleri hemen kapat.']],
+ kutu:[['Amaç','En çok kutuyu kapan kazanır.'],
+  ['Nasıl','Sırayla iki komşu nokta arasına bir çizgi çekin. Bir kutunun dördüncü kenarını çizen o kutuyu alır ve bir daha oynar.'],
+  ['İpucu','Üçüncü kenarını çizdiğin kutuyu rakip kapar. Oyun sonunda zincirleri kimin açtığı çok önemlidir.']],
+ dortlu:[['Amaç','Dört taşını yan yana getiren ilk oyuncu ol.'],
+  ['Nasıl','Bir sütuna dokun, taşın o sütunun en altındaki boş yere düşer. Yatay, dikey ya da çapraz dört taş yan yana gelince oyun biter.']],
+ xox:[['Amaç','Üç işaretini yan yana getiren kazanır.'],
+  ['Nasıl','Sırayla boş karelere dokunun. Yatay, dikey ya da çapraz üç aynı işaret kazanır. Tahta dolarsa berabere. Telefona karşı oynarken zorluğu düğmeden değiştirebilirsin; Yenilmez modda telefon hiç kaybetmez.']],
+ tkm:[['Amaç','Telefona karşı 3 sayıya ilk ulaşan kazanır.'],
+  ['Kurallar','Taş, Kağıt ya da Makas’tan birini seç. Telefon aynı anda seçer.\n- Taş makası kırar.\n- Makas kağıdı keser.\n- Kağıt taşı sarar.\nAynı şeyi seçerseniz berabere.']],
+ yirmibir:[['Amaç','Kartlarının toplamı 21’i geçmeden kurpiyerinkinden yüksek olsun.'],
+  ['Değerler','2’den 10’a kadar kartlar üstündeki sayı kadar, J, Q ve K 10 sayılır. A, işine gelecek şekilde 1 ya da 11 sayılır.'],
+  ['Oyun','Bahsini seç (5, 10 ya da 25 fiş) ve Dağıt’a bas. Sana iki kart, kurpiyere bir açık bir kapalı kart gelir.\n- Kart çek: bir kart daha alırsın.\n- Dur: kartların bu kadar.\n- İkiye katla: bahsini ikiye katlar, tek kart alır ve durursun.'],
+  ['Sonuç','21’i geçersen kaybedersin. Kurpiyer 17 olana kadar kart çeker. İlk iki kartla 21 yaparsan bahsinin 1,5 katını kazanırsın. Fişin biterse 100 fişle yeniden başlarsın.']],
+ pisti:[['Amaç','Ortadaki kartları toplayarak telefondan çok puan al.'],
+  ['Dağıtım','Ortaya 4 kart açılır, sadece en üstteki görünür. İkinize de 4 kart verilir. Elindeki kartlar bitince deste bitene kadar 4’er kart daha gelir.'],
+  ['Kart almak','Sıran gelince elinden bir kart at.\n- Attığın kart ortadaki en üst kartla aynı değerdeyse bütün yığını alırsın.\n- Vale (J) atarsan yığında ne olursa olsun hepsini alırsın.\n- Hiçbiri değilse kartın yığının üstüne konur.'],
+  ['Pişti','Ortada tek kart varken aynı değerde kart atarsan pişti olur ve 10 puan alırsın. Tek valenin üstüne vale atarsan 20 puan.'],
+  ['Puanlar','Oyun sonunda: en çok kartı alan 3, her A 1, her J 1, sinek 2 iki, karo 10 üç puan. Ortada kalan son kartları en son kart alan oyuncu alır.']],
+ beszar:[['Amaç','5 zarla 13 turda tablonun bütün satırlarını doldurup en yüksek puanı yap.'],
+  ['Zar atmak','Her turda en çok 3 kez zar atarsın. İlk atıştan sonra tutmak istediğin zarlara dokun, sarıya döner. Yeniden at dediğinde yalnız tutmadığın zarlar atılır.'],
+  ['Satır seçmek','Zarlar istediğin gibi olunca tablodan bir satıra dokun. Yeşil sayılar o satıra yazacağın puanı gösterir. Her satır bir kez kullanılır; uymayan bir satırı seçersen oraya 0 yazılır.'],
+  ['Satırlar','- Birler … Altılar: o sayıdaki zarların toplamı.\n- Üçlü / Dörtlü: aynı 3 ya da 4 zar varsa bütün zarların toplamı.\n- Ful: 3 aynı + 2 aynı, 25 puan.\n- Küçük sıra (4 ardışık) 30, Büyük sıra (5 ardışık) 40.\n- Beş zar: hepsi aynı, 50. Şans: bütün zarların toplamı.'],
+  ['Hediye','Üstteki altı satırın toplamı 63 ya da daha fazlaysa 35 puan hediye alırsın.']],
+ yilanmer:[['Amaç','Piyonunu 1. kareden 100. kareye ilk ulaştır.'],
+  ['Zar','Sıran gelince Zar at’a bas. Piyonun zardaki sayı kadar ilerler. Kareler alttan başlayıp yılan gibi kıvrılarak yukarı gider.'],
+  ['Merdiven ve yılan','- Merdivenin alt ucuna gelirsen üst ucuna çıkarsın.\n- Yılanın başına gelirsen kuyruğuna kadar inersin.'],
+  ['Kurallar','6 atan bir daha atar. 100’e tam sayıyla varmalısın: fazla gelirse 100’den sonra geri sayarsın. Telefona karşı ya da iki kişi oynayabilirsin.']],
+ satranc:[['Amaç','Rakibin şahını kaçamayacağı şekilde tehdit et: buna şah mat denir. Telefona karşı oynarken beyaz sensin ve sen başlarsın.'],
+  ['Hamle yapmak','Taşına dokun, gidebileceği kareler noktayla işaretlenir. Rakip taş alabileceğin kareler halkayla gösterilir. Hedef kareye dokun.'],
+  ['Taşlar','- Piyon: bir kare ileri, ilk hamlede iki kare; çapraz önündeki taşı alır.\n- At: L şeklinde gider, taşların üstünden atlar.\n- Fil: çapraz istediği kadar.\n- Kale: düz istediği kadar.\n- Vezir: düz ve çapraz istediği kadar.\n- Şah: her yöne bir kare.'],
+  ['Özel hamleler','Rok: şahın iki kare yana gidip kalenin yanına geçmesi; şaha dokun, iki kare yanı işaretliyse yapılabilir. Son sıraya ulaşan piyon vezir olur. Geçerken alma da desteklenir.'],
+  ['Şah ve beraberlik','Şahın tehdit altındaysa kare kırmızı olur ve tehditten kurtulman gerekir. Hamle yoksa ve şahın tehdit altında değilse pat olur, berabere biter. Geri al son hamleni geri alır, Zorluk telefonun ne kadar derin düşüneceğini değiştirir.']],
+ dokuztas:[['Amaç','Rakibin taş sayısını 2’ye indir ya da hamle yapamaz hale getir.'],
+  ['1. bölüm: yerleştirme','Sırayla 9’ar taşınızı tahtadaki boş noktalara koyarsınız. Yeşil noktalar koyabileceğin yerlerdir.'],
+  ['Üçlü','Bir çizgi üzerinde üç taşını yan yana getirirsen üçlü olur ve rakibin bir taşını alırsın: kırmızı kesik çizgili taşlardan birine dokun. Rakibin üçlüdeki taşı, başka taşı varken alınamaz.'],
+  ['2. bölüm: kaydırma','Taşlar bitince sırayla bir taşına dokunup çizgiyle bağlı yandaki boş noktaya kaydırırsın. Üçlüyü bozup yeniden kurmak da yeni bir taş aldırır.'],
+  ['Uçma','Yalnız 3 taşın kalınca taşlarını istediğin boş noktaya uçurabilirsin. 2 taşı kalan kaybeder.']],
+ uctas:[['Amaç','Üç taşını aynı çizgiye dizen kazanır: yatay, dikey ya da çapraz.'],
+  ['Yerleştirme','Sırayla 3’er taşınızı boş noktalara koyarsınız. Bu sırada üçlü yapan hemen kazanır.'],
+  ['Kaydırma','Bütün taşlar konunca her hamlede bir taşına dokunup çizgiyle bağlı yandaki boş noktaya kaydırırsın. Orta nokta her yöne bağlıdır, köşeler yalnız yanlarına ve ortaya bağlıdır.'],
+  ['Beraberlik','60 hamlede kimse kazanamazsa oyun berabere biter. Her yeni oyunda başlayan değişir.']],
+ kibrit:[['Amaç','Son kibriti almak zorunda kalan kaybeder. Rakibini son kibrite mahkum et.'],
+  ['Kibrit almak','Sıran gelince tek bir sıradan istediğin kadar kibrit alırsın, en az bir tane. Bir kibrite dokununca o kibrit ve sağındakilerin hepsi seçilir. Sonra Al düğmesine bas.'],
+  ['İpucu','Sona doğru her sırada birer kibrit kalmışsa, karşı tarafa tek sayıda kibrit bırakmaya çalış. Zor modda telefon hiç hata yapmaz.']],
+ amiral:[['Amaç','Düşmanın 5 gemisini onunkilerden önce batır.'],
+  ['Filo','Uçak gemisi (5 kare), Kruvazör (4), Muhrip (3), Denizaltı (3) ve Hücumbot (2). Gemiler birbirine değmez. Gemilerin rastgele yerleşir; beğenmezsen Gemileri karıştır, sonra Savaşı başlat.'],
+  ['Ateş etmek','Üstteki düşman denizinde bir kareye dokun.\n- Beyaz nokta: ıska.\n- Kırmızı: isabet, gemiye vurdun.\n- Koyu kırmızı: gemi battı, çevresi kendiliğinden işaretlenir.'],
+  ['Sıra','Her atıştan sonra sıra telefona geçer ve o da senin denizine ateş eder. Alttaki küçük tahtada kendi gemilerini ve telefonun atışlarını görürsün. İsabet alınca gemiyi bulmak için yanındaki karelere ateş et.']],
+ hex:[['Amaç','Kırmızı üst ve alt kenarı, mavi sol ve sağ kenarı kendi taşlarıyla kesintisiz birleştirmeye çalışır. Kenarların rengi kime ait olduğunu gösterir.'],
+  ['Hamle','Sırayla boş bir altıgene dokunup taş koyun. Taşlar bir daha yer değiştirmez.'],
+  ['Bağlantı','Kenarları ortak olan altıgenler bağlıdır. Kendi iki kenarını birbirine bağlayan ilk oyuncu kazanır. Bu oyunda berabere yoktur, biri mutlaka kazanır.'],
+  ['İpucu','Merkez çok değerlidir. Taşlarını arada bir boşluk bırakarak çapraz yerleştirirsen rakip araya girse bile bağlantıyı korursun. Tahta boyunu 7, 9 ya da 11 yapabilirsin.']],
+ superxox:[['Amaç','Büyük tahtada üç küçük tahtayı yan yana kazanan oyunu kazanır.'],
+  ['Küçük tahtalar','9 küçük XOX tahtası vardır. Bir küçük tahtada üç işaretini yan yana getirirsen o tahta senin olur ve üstünde büyük harfin görünür.'],
+  ['Nereye oynanır','Oynadığın karenin küçük tahtadaki yeri, rakibin hangi küçük tahtaya oynayacağını belirler. Örneğin bir tahtanın sağ üst karesine oynarsan rakip, büyük tahtadaki sağ üst tahtaya oynamak zorundadır. Oynanacak tahta sarı parlar.'],
+  ['Serbest hamle','Gönderildiğin tahta kazanılmış ya da doluysa istediğin tahtaya oynayabilirsin. Rakibi işine yarayacak bir tahtaya göndermemeye dikkat et.']],
+ kurt:[['Amaç','Bir kurt ve dört kuzu var. Kurt kuzuların başladığı alt sıraya ulaşmaya, kuzular kurdu kıstırmaya çalışır. Üstten kuzular mı kurt mu olacağını ya da iki kişi oynayacağını seç.'],
+  ['Kurt','Kurt koyu karelerde çapraz olarak bir kare ileri ya da geri gider. Kurt başlar. Gidebileceği kareler beyaz noktayla gösterilir.'],
+  ['Kuzular','Her hamlede bir kuzu seçip onu çapraz olarak bir kare ileri, yani yukarı götürürsün. Kuzular geri gidemez. Taş alma yoktur.'],
+  ['Kazanmak','Kurt alt sıraya ulaşırsa kurt kazanır. Kurt hiçbir yöne gidemezse kuzular kazanır. Kuzular yan yana bir duvar gibi ilerlerse kurdu kıstırabilir. Üstteki bilgi kurdun alt sıraya kaç adım uzakta olduğunu gösterir.']],
+ renksavas:[['Amaç','Renkli tablonun yarısından fazlasını kendi bölgene kat.'],
+  ['Başlangıç','Sen sol alt köşedeki kareden, rakibin sağ üst köşedeki kareden başlar. Kendi karelerinde beyaz, rakibinkilerde koyu nokta görünür.'],
+  ['Renk seçmek','Sıran gelince alttaki renklerden birine dokun. Bütün bölgen o renge boyanır ve bölgene değen o renkteki bütün kareler artık senindir. Böylece bölgen her hamlede büyür.'],
+  ['Kural','Kendi şu anki rengini ve rakibin rengini seçemezsin; bu düğmelerde 1 ve 2 yazar. Rakibin ihtiyaç duyduğu rengi önce almak iyi bir hiledir.']]
+};
+const QT={plaka:'Plaka kodları 01 Adana’dan 81 Düzce’ye kadar gider. Büyük şehirler: 06 Ankara, 34 İstanbul, 35 İzmir.',element:'Simgeler çoğunlukla Latince adlardan gelir: demir Fe, altın Au, gümüş Ag, sodyum Na.',once:'Yıllarını bildiğin olaylarla karşılaştır. Cevaptan sonra iki olayın yılı da gösterilir.',
+  ingilizce:'Soru bazen İngilizceden Türkçeye, bazen Türkçeden İngilizceye sorulur.',almanca:'Soru bazen Almancadan Türkçeye, bazen Türkçeden Almancaya sorulur.',carpim:'Çarpım tablosundan sorular gelir. Hızlı cevapladıkça daha çok soru görürsün.',
+  asal:'Asal sayı yalnız 1’e ve kendisine bölünür: 2, 3, 5, 7, 11, 13 … 1 asal değildir. Çift sayıların 2 dışında hiçbiri asal değildir.',karsilastir:'İki işlemi de kafandan hesapla ve sonucu büyük olanı seç.',
+  dizi:'Ardışık sayılar arasındaki farka ya da orana bak: 2, 4, 8, 16 her seferinde 2 katı; 3, 7, 11, 15 her seferinde +4.',kesir:'İki kesri karşılaştırmak için çapraz çarp: 3/4 ile 5/7 için 3×7=21, 5×4=20, demek ki 3/4 büyük.',
+  ikilik:'İkilik sayıda sağdan sola basamaklar 1, 2, 4, 8, 16 … değerindedir. 1011 = 8 + 0 + 2 + 1 = 11.',romen:'I=1, V=5, X=10, L=50, C=100, D=500, M=1000. Küçük rakam büyük rakamın solundaysa çıkarılır: IV=4, IX=9, XL=40.',
+  saat:'Kısa siyah çubuk akrep saati, uzun turuncu çubuk yelkovan dakikayı gösterir. Yelkovan her rakamda 5 dakika ilerler: 3’te ise 15 geçe, 6’da ise buçuk.',genel:'Coğrafya, tarih, bilim ve sanattan karışık sorular gelir.',kita:'Ülkenin hangi kıtada olduğunu seç. Rusya ve Türkiye gibi iki kıtadaki ülkelerde yaygın kabul edilen kıta sorulur.',
+  atasozu:'Atasözünün ilk yarısı verilir, doğru devamını seç.',esanlam:'Aynı anlama gelen kelimeyi bul: siyah = kara gibi.',zitanlam:'Karşıt anlamlı kelimeyi bul: uzun ↔ kısa gibi.'};
+function tutSteps(id){if(TUT[id])return TUT[id];if(!id.endsWith('Q'))return null;const k=id.slice(0,-1),q=QUIZ.find(x=>x[0]==k);if(!q)return null;
+  const s=[['Amaç',q[5]],['Cevaplamak','Sorunun altında 4 şık vardır. Doğru olduğunu düşündüğün şıkka dokun. Doğru şık yeşil yanar. Yanlış seçtiysen seçtiğin şık kırmızı olur ve doğrusu yeşille gösterilir.']];
+  s.push(q[6]?['Süre','Toplam 60 saniyen var. Ne kadar hızlı cevaplarsan o kadar çok soru görürsün. Yanlış cevap puan götürmez ama doğrusunu gösterdiği için biraz zaman kaybettirir. En çok doğru sayın saklanır.']:['Tur','Her tur 10 sorudur. Tur bitince kaç doğru yaptığın gösterilir ve en iyi sonucun saklanır. Yeni tur ile tekrar başlarsın; sorular her turda değişir.']);
+  if(QT[k])s.push(['İpucu',QT[k]]);return s}
+function tutorial(id,auto){const g=GAMES.find(x=>x[0]==id),S=tutSteps(id);if(!g||!S)return;let i=0;document.querySelector('.tut')?.remove();
+  const o=document.createElement('div');o.className='tut';
+  const body=t=>{const L=t.split('\n');let h='',ul=false;for(const l of L){if(l.startsWith('- ')){if(!ul){h+='<ul>';ul=true}h+=`<li>${l.slice(2)}</li>`}else{if(ul){h+='</ul>';ul=false}h+=`<p>${l}</p>`}}return h+(ul?'</ul>':'')};
+  const close=()=>{store.set('tut:'+id,1);o.classList.add('out');setTimeout(()=>o.remove(),180);if(auto&&route==id)show(id)};
+  function draw(){o.innerHTML=`<div class="tbox" role="dialog" aria-modal="true" aria-label="${g[1]}: nasıl oynanır"><div class="thd"><i style="background:${g[4]}">${g[3]}</i><div><small>Nasıl oynanır</small><b>${g[1]}</b></div><button class="tsk" data-a="x">Atla</button></div>
+    <div class="tdots">${S.map((_,k)=>`<span class="${k==i?'on':k<i?'dn':''}"></span>`).join('')}</div><div class="tstep">Adım ${i+1} / ${S.length}</div><h3>${S[i][0]}</h3><div class="tbody">${body(S[i][1])}</div>
+    ${i==S.length-1?'<p class="tfoot">Bu anlatımı oyun ekranında sağ üstteki ? düğmesiyle istediğin zaman yeniden açabilirsin.</p>':''}
+    <div class="tnav"><button data-a="p" ${i?'':'disabled'}>Geri</button><button class="pri" data-a="n">${i==S.length-1?'Oyuna başla':'İleri'}</button></div></div>`}
+  o.onclick=e=>{const a=e.target.closest('[data-a]')?.dataset.a;if(a=='x')close();else if(a=='p'&&i>0){i--;draw()}else if(a=='n'){if(i<S.length-1){i++;draw()}else close()}};
+  let sx=null;o.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});o.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)<50)return;if(dx<0&&i<S.length-1){i++;draw()}else if(dx>0&&i>0){i--;draw()}});
+  document.body.appendChild(o);draw();CL.push(()=>o.remove())}
+
 /* ---------- MENÜ ---------- */
 const GAMES=[
  ['fetih','Harita Fethi','Soruları bil, bölgeleri al','⬢','#d92b2b',fetih,'Öne çıkanlar'],
@@ -2420,8 +3231,8 @@ const GAMES=[
  ['tektas','Tek Taş','Tek taş kalana kadar atla','●','#ff5a3c',tektas,'Bulmacalar'],
  ['kayan','Kayan Bulmaca','Sayıları sıraya diz','15','#5b8ae6',kayan,'Bulmacalar'],
  ['hanoi','Hanoi Kulesi','Diskleri taşı','≡','#8b5a2b',hanoi,'Bulmacalar'],
- ['pasyans','Pasyans','Tek kişilik kart oyunu','A♠','#16a085',pasyans,'Kart oyunları'],
- ['buyuk','Büyük mü Küçük mü','Sıradaki kartı tahmin et','K♥','#d92b2b',buyuk,'Kart oyunları'],
+ ['pasyans','Pasyans','Tek kişilik kart oyunu','A♠','#16a085',pasyans,'Kart ve zar oyunları'],
+ ['buyuk','Büyük mü Küçük mü','Sıradaki kartı tahmin et','K♥','#d92b2b',buyuk,'Kart ve zar oyunları'],
  ['yilan','Yılan','Ye, uza, çarpma','~','#148a45',yilan,'Hareketli oyunlar'],
  ['tugla','Tuğla Kırma','Topla bütün tuğlaları kır','▬','#e8690f',tugla,'Hareketli oyunlar'],
  ['pinpon','Pinpon','Telefona karşı masa tenisi','◍','#2350c4',pinpon,'Hareketli oyunlar'],
@@ -2465,6 +3276,19 @@ const GAMES=[
  ['dortlu','Dörtlü Bağlantı','Dört taşı yan yana getir','4','#f2b705',dortlu,'Strateji ve iki kişilik'],
  ['xox','XOX','Telefona karşı ya da iki kişi','XO','#ff5a3c',xox,'Strateji ve iki kişilik'],
  ...QUIZ.map(q=>[q[0]+'Q',q[1],q[2],q[3],q[4],v=>quiz(v,q[0],q[5],q[6]),['genel','plaka','element','kita','once'].includes(q[0])?'Bilgi yarışmaları':['atasozu','esanlam','zitanlam','ingilizce','almanca'].includes(q[0])?'Dil yarışmaları':'Matematik yarışmaları']),
+ ['yirmibir','Yirmi Bir','Kurpiyere karşı 21','21','#141938',yirmibir,'Kart ve zar oyunları'],
+ ['pisti','Pişti','Telefona karşı pişti','J♣','#16a085',pisti,'Kart ve zar oyunları'],
+ ['beszar','Beş Zar','Zar at, tabloyu doldur','⁙','#e8432a',beszar,'Kart ve zar oyunları'],
+ ['yilanmer','Yılan Merdiven','Zar at, merdivenle çık','⇡','#3fae5a',yilanmer,'Kart ve zar oyunları'],
+ ['satranc','Satranç','Telefona karşı ya da iki kişi','♞&#xFE0E;','#6b4a2a',satranc,'Strateji ve iki kişilik'],
+ ['dokuztas','Dokuz Taş','Üçlü yap, rakibin taşını al','⊡','#8b5a2b',dokuztas,'Strateji ve iki kişilik'],
+ ['uctas','Üç Taş','Üç taşı aynı çizgiye diz','⁂','#e8690f',uctas,'Strateji ve iki kişilik'],
+ ['kibrit','Kibrit Oyunu','Son kibriti alan kaybeder','|||','#d92b2b',kibrit,'Strateji ve iki kişilik'],
+ ['amiral','Amiral Battı','Düşman filosunu batır','◈','#1f5fd6',amiral,'Strateji ve iki kişilik'],
+ ['hex','Hex','Kendi kenarlarını birleştir','⬡','#2350c4',hex,'Strateji ve iki kişilik'],
+ ['superxox','Süper XOX','XOX içinde XOX','#','#7d3cc8',superxox,'Strateji ve iki kişilik'],
+ ['kurt','Kurt ve Kuzular','Kurdu kıstır ya da kaç','KK','#3d7a2a',kurt,'Strateji ve iki kişilik'],
+ ['renksavas','Renk Savaşı','Renk seç, alanını büyüt','◩','#ff5a3c',renksavas,'Strateji ve iki kişilik'],
  ['tkm','Taş Kağıt Makas','Telefona karşı, 3 sayı','TKM','#5b8ae6',tkm,'Strateji ve iki kişilik']];
 function home(v){
   const cats=[...new Set(GAMES.map(g=>g[6]))];
@@ -2475,7 +3299,9 @@ function home(v){
 let route='';
 function show(id){CL.forEach(f=>{try{f()}catch(e){}});CL=[];const v=$('#view');v.onclick=null;v.innerHTML='';window.scrollTo(0,0);const g=GAMES.find(x=>x[0]==id);route=g?id:'';
   $('#ttl').textContent=g?g[1]:'Cep Oyunları';$('#back').style.display=g?'block':'none';document.title=g?g[1]+' · Cep Oyunları':'Cep Oyunları';
-  try{(g?g[5]:home)(v)}catch(e){v.innerHTML='<div class="panel">Bir hata oldu. Geri dönüp tekrar dene.</div>';console.error(e)}}
+  try{(g?g[5]:home)(v)}catch(e){v.innerHTML='<div class="panel">Bir hata oldu. Geri dönüp tekrar dene.</div>';console.error(e)}
+  const ht=g&&tutSteps(id);$('#help').hidden=!ht;if(ht&&!store.get('tut:'+id))tutorial(id,true)}
+$('#help').onclick=()=>{if(route)tutorial(route)};
 function go(id){if(location.hash.slice(1)!==id){try{location.hash=id}catch(e){show(id)}}else show(id)}
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
 $('#back').onclick=()=>go('');
