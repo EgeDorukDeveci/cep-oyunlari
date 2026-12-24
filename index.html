@@ -1632,7 +1632,7 @@ function fetih(v){
     const deco=C.map((c,i)=>`<g id="fd${i}">${c.sp.map(([dx,dy],k)=>{const x=c.c[0]+dx,y=c.c[1]+dy;return c.deco==0?tree(x,y,k?1:1.1)+tree(x+5,y+2,.85):c.deco==1?mount(x,y,k?.9:1.1):hill(x,y)}).join('')}</g>`).join('');
     svgStatic=defs+`<rect width="${MW}" height="${MH}" fill="url(#fsea)"/><rect width="${MW}" height="${MH}" fill="url(#fwv)"/>`+boat+compass+
       `<g><path d="${land}" fill="none" stroke="rgba(170,225,255,.28)" stroke-width="28" stroke-linejoin="round"/><path d="${land}" fill="none" stroke="rgba(190,235,255,.4)" stroke-width="15" stroke-linejoin="round"/><path d="${land}" fill="#e9d6a0" stroke="#efdcaa" stroke-width="7" stroke-linejoin="round" filter="url(#fsh)"/></g>`+
-      `<g id="fl">${C.map((c,i)=>`<path class="frg" data-i="${i}" d="${c.d}"/>`).join('')}</g>`+
+      `<g id="fl">${C.map((c,i)=>`<path class="frg" data-i="${i}" d="${c.d}" role="button" aria-label="${c.name}"/>`).join('')}</g>`+
       `<path d="${land}" fill="url(#ftx)" pointer-events="none"/><g pointer-events="none" id="fdc">${deco}</g><g id="fh" pointer-events="none"></g><g id="fx" pointer-events="none"></g>`;
     $('#map',v).innerHTML=svgStatic}
   /* --- oyun --- */
