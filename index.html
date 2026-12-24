@@ -347,6 +347,8 @@ main>.note{color:rgba(255,255,255,.82);padding:0 4px}
 .kult.rdy{background:linear-gradient(90deg,#ff5a3c,#f59e0b);color:#fff;animation:kglow2 1.2s ease-in-out infinite}
 @keyframes kglow{50%{box-shadow:0 0 0 4px rgba(124,58,237,.3)}}
 @keyframes kglow2{50%{box-shadow:0 0 0 4px rgba(255,90,60,.3)}}
+.fq.top{bottom:auto;top:8px;animation-name:fqdn}
+@keyframes fqdn{from{transform:translateY(-115%);opacity:.4}}
 /*ENDFTCSS*/
 </style>
 </head>
@@ -1656,7 +1658,7 @@ function fetih(v){
       if(isCap(i))h+=castle(x,y-4,PC[owner[i]].c||'#888')+`<g transform="translate(${x.toFixed(1)} ${(y+19).toFixed(1)})">${[0,1].map(k=>`<circle cx="${k?4:-4}" cy="0" r="2.6" fill="${capHits[i]>k?'#ffd34d':'rgba(255,255,255,.55)'}" stroke="#3b2a1a" stroke-width=".8"/>`).join('')}</g>`;
       else if(owner[i])h+=flag(x-2,y+1,PC[owner[i]].c,i==fresh);
       h+=`<text class="flb${owner[i]?' o':''}" x="${x.toFixed(1)}" y="${(y+(isCap(i)?13:12)).toFixed(1)}">${c.name}</text>`});
-    if(target>=0){const [x,y]=C[target].c;h+=`<g transform="translate(${x.toFixed(1)} ${(y-24).toFixed(1)})" class="fsw"><circle r="9" fill="#141938" stroke="#ffd34d" stroke-width="1.5"/><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M-6 3l3 3M6 3l-3 3" stroke="#ffd34d" stroke-width="2" stroke-linecap="round"/></g>`}
+    if(target>=0){const [x,y]=C[target].c;h+=`<g transform="translate(${x.toFixed(1)} ${(y-24).toFixed(1)})"><g class="fsw"><circle r="9" fill="#141938" stroke="#ffd34d" stroke-width="1.5"/><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M-6 3l3 3M6 3l-3 3" stroke="#ffd34d" stroke-width="2" stroke-linecap="round"/></g></g>`}
     $('#fh',v).innerHTML=h;
     const a=owner.filter(x=>x==1).length,b=owner.filter(x=>x==2).length,n=CNT();$('#ca',v).textContent=a;$('#cb',v).textContent=b;$('#rd',v).textContent=Math.min(round,maxR)+' / '+maxR;
     $('#b1',v).style.width=(100*a/n)+'%';$('#b2',v).style.width=(100*b/n)+'%';
@@ -1674,7 +1676,7 @@ function fetih(v){
   function showQ(i,who,ai){qk=pick(QKEYS);q=QG[qk]();$('#qc',v).textContent=QN[qk];$('#qt',v).innerHTML=`${who} <span style="opacity:.6">→</span> ${M.cells[i].name}${isCap(i)?` <em>başkent ${capHits[i]+1}/2</em>`:''}`;
     $('#qq',v).textContent=q.q;$('#qp',v).innerHTML=q.pic||'';const short=q.opts.every(o=>String(o).length<=13);$('#qo',v).className='fopts'+(short?' two':'');
     $('#qo',v).innerHTML=q.opts.map((o,k)=>`<button data-k="${k}" ${ai?'disabled':''}><i>${'ABCD'[k]}</i><span>${o}</span></button>`).join('');
-    const qb=$('#qb',v);qb.hidden=false;qb.style.animation='none';void qb.offsetWidth;qb.style.animation='';setRing(15)}
+    const qb=$('#qb',v);qb.classList.toggle('top',M.cells[i].c[1]>MH*.52);qb.hidden=false;qb.style.animation='none';void qb.offsetWidth;qb.style.animation='';setRing(15)}
   function setRing(s){$('#ql',v).textContent=s;const r=$('#qr',v);r.style.strokeDashoffset=(94.25*(1-s/15)).toFixed(2);r.classList.toggle('lo',s<=5)}
   function ask(i){target=i;from=fromOf(i);busy=true;draw();showQ(i,pName(turn),false);ban('');
     qleft=15;clearInterval(timer);timer=setInterval(()=>{qleft--;setRing(Math.max(0,qleft));if(qleft<=0){clearInterval(timer);answer(-1)}},1000);leave(()=>clearInterval(timer))}
